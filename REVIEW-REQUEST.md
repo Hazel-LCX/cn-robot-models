@@ -2,26 +2,31 @@
 
 > 审核台审毕请在本文件顶部标注"已审 + 日期"，结论追加进 REVIEW.md。历次送审全文可在 git 历史回溯。
 
-【送审类型】**协议②选型送审（M12 启动门）**——M11 闭环（R46）后维护态首个新里程碑，R46 裁定②"M12+ 候选动前先协议②"之执行件。
+【送审类型】**协议⑤ S7 送审（M12 全链）**——R47 四决策点全批放行后，deeprobotics_dr02_std S1–S7 全链完成件（第十三模型）。
 
 【背景：在做什么】
-M12 候选池四路侦察完毕（M11 recon 两仓树 + 今日 DR02 Standard 原件 base64 拉取 lxml 权威计数，侦察件 `workspace/m11_recon/` 不入库）：
-- **A. DR02 Standard 平替**（`DeepRoboticsLab/deep_robotics_model@530e01a5`，树 422 件今日实测同数）：M6 留档"平替整组留后续"+官网 68 kg/21R 口径 M6 双配置对比已取证；`DR02/urdf/standard/DR02-std.urdf`（26,125 B）+ `DR02/mjcf/standard/DR02_std.xml`（21,705 B）双格式全、变体子目录自包含；**lxml 权威 24 link / 23 joint = 21R + 2F 无 floating**（21=腰 1+臂 4×2+腿 6×2，与 M6 官网"21R"逐位复现；pro=31R 同构对照）；mass 22 段 min 0.697/max 21.337 kg 零质量 0；mesh 22 引→22 唯一全 `./meshes/` 显式前缀（与 pro 同款风格）池 22 件=22 唯一**全收零未收预期**；MJCF 24 body/21 joint=21 hinge 全驱动。
-- **B. T2 Revo2Hand**（booster_assets@12a97516）：M8 在档 53R（基座 31+22），变体矩阵第二件候选。
-- **C. M20S**（deep_robotics_model）：urdf+xml 双格式全；轮足四足，与在库 M20 同拓扑族。
-- **D. S10**（同仓）：urdf+xml 双格式全（usd 仓级件排除先例）；轮足四足小机型，同拓扑族。
+R47 放行后全链一次推进（全数字程序化，与报告 JSON 同源）：
+- **S1**：config 程序化生成（以 pro config 为基、R47 四裁定+预警写入 note）；直连命中 `530e01a5`（DR 仓第六次零漂移）、133 文件/151.7 MB（M6 同款整树）、**blob-parity 129 件失配 0**、license 快照与 pro sha256 逐位同物 `6bc5967b`；**R47 禁令执行：std 侧整组收、零复用 pro 网格**。
+- **S2 = 10 PASS / 0 WARN / 0 FAIL 全绿**：URDF 24 link/23 joint=**21R+2F**（与贵台 ElementTree 复现一致）、22 引→22 唯一池 22 全收零未收；MJCF nbody=25/njnt=22/nq=28/**nu=21**（21 hinge 全驱动）。
+- **S3 = 10 PASS / 3 WARN / 0 FAIL / 1 SKIP**：两侧总量 **67.575 kg 同值 vs 官网 68（−0.6%，贵台 R47 预锚逐位命中）**；**交叉对账史上最净：逐 body 质量 22/22 完全一致 + COM 差 0.00e+00**（变体内 URDF↔MJCF 完全同构）；21 对轴差 0；无惯量 2 link=IMU 座；collision 全基元（mesh 0——pro 为 collision-mesh 混合首例，同仓双变体风格不同如实披露）。
+- **S4**：**46 物理文件 / 28.1 MB 三锚全过**；std 22 网格双侧同哈希分目录落位（b644d524 交叉锚 22/22 实证）；excluded 3 = pro 侧整组（M6 角色互换）；pro 70 mesh+usd 10 走未覆盖平账。
+- **R47 附加条款交付=变体对账全量**（dr02_std_vs_pro.py，raw 整树含 pro 侧便利）：**名级全集子集**（关节 23/23、link 24/24、mesh 22/22 全为 pro 名集子集，std 独有 0；pro 独有 16 关节=头 2+腰 pitch/roll+腕 3×2 共 10 活动关节+6 fixed）但**物理内容大面积重做**——**网格 blob 同名同物 0 件**（尺寸方向 std 更大 4/更小 14，非单侧轻量化坐实）、同名 link **mass 8 处重称**（body 21.337 vs 19.456 等）、**inertial origin 12 处重移**、**waist_z origin z 0.29 vs 0.176=11.4 cm 真差异**（standard 单自由度腰轴位不同）、shoulder_y origin 0.2349 vs 0.235=1e-4 舍入差如实记录；与 WujiHand"部分同物"对照=**对账新形态第二例（同名不同物贯穿结构与网格两层）**。
+- **S5（零改码，pipeline 仅新增 config）**：**21 滑条（21R）**、断网 30 资源 0 外网、**包围盒 y [0.000, 1.794]**（与 pro 1.792 零位同带；官网 std 身高无独立取证如实记录不作对账断言）、截图存档画面判读合格（双足人形无头/4 自由度双臂/整机闭合无幽灵件）；**十二模型基线逐位回归 12/12**（0.334/1.323/0.298/1.319/1.180/0.675/1.792/0.955/1.413/1.413/0.937/0.520——WujiHand 1.413 首次入基线表）。
+- **S6**：**158,221 steps/s（6.3 µs/step，加载 73.3 ms）——十三点序列新第一**（超 pro 110,257 达 44%：njnt 22/ngeom 52/nbody 25 结构更轻，"几何简单度主导步速"再证）；**展幅 14.3% 稳过**（<20% 线，无需对照实验）。
+- **S7**：std 模型页全文（**谱系首行+pro 互链=条件①**；披露 5 节：**网格同名不同物=附加条款核心**/变体对账第二例/官方基准口径复用/IMU 座+全基元碰撞/S6 新第一）；pro 页三处更新（引言互链+配对行升格+口径注记）；LICENSES.md 复指行注明**变体件口径（云深处线首件）**（**条件②**）；后续变体留池（**条件③**）；顶层 README 收录行/披露索引/M12 表/预览链接。
 
 【决策点】
-1. **M12 选型**：推荐 **A = DR02 Standard 平替**；备选 B（T2 Revo2Hand，变体矩阵第二件）；C/D 不推本轮（拓扑与 M20 重复，列池留档）。
-2. **license 口径**：**同仓复指** deep_robotics_model——BSD-3-Clause（M2 先例；blob `cdc6c065…` 与 Lite3/M20/DR02/M20_Piper/X30 五件逐字节同物，R40 五重同物线延续为第六件）。无新定性，请确认复指适用。
-3. **变体件口径（请裁，不自动套用）**：本件为**云深处线首个变体件**——是否沿用 R44 WujiHand 三条件同款（①模型页谱系首行+pro 页互链；②LICENSES 复指行注明变体件口径；③后续变体留池每件走协议②）？**我方倾向适用**（方法论一致性：M11"变体对账新形态"跨厂商迁移首例——基座/共享 link 与 pro 逐位对账+差异全量披露，正是 R46 总账指明的方向）；命名拟 `deeprobotics_dr02_std`（对齐上游 standard 命名）。
-4. **S1 范围预记**：standard 双子目录整组自包含（预期 urdf 侧 22 池全收零未收）；excluded 预期=usd 等仓级件（Lite3/M20/S10 先例同款）；S3 官方基准=官网 68 kg/21R（M6 取证在档复用，不重复取证）。
+1. **S2/S3 全绿确认**：本件无 FAIL（对比 M11 的 logo 家族遗传）——S2 10/0/0、S3 10/3/0/1，WARN 均有处置记录（IMU 座/无 collision 6 link/空 body 2，家族先例同款）。
+2. **R47 附加条款执行核验**：网格同名不同物披露段=模型页披露 1（全量数据：0 同物/尺寸方向不一/样例字节/交叉锚/禁令遵守声明）+变体对账第二例=披露 2（名级全集子集+物理重做三层）——请核验是否达附加条款要求。
+3. **S6 序列新第一**：158,221 steps/s 入十三点序列为首点（超 pro 44%，结构事实支撑；跨模型不可比 M2 定案不变）——是否接受。
+4. **R47 三条件执行核验**：①谱系首行+pro 互链 ✓；②LICENSES 变体件口径行（云深处线首件）✓；③后续变体留池 ✓。
 
 【倾向+理由】
-倾向 **A（DR02 Standard）**：①**变体对账新形态跨厂商迁移**——M11 在 booster 线建立的"基座逐位+共享 link 全量+池外件身份"对账法迁移到云深处线，证明方法论可泛化（R46 总账"两件真发现=变体≠复制品"的自然延伸）；②**证据成本最低**：M6 留档官网口径+双配置对比在档、M11 侦察+今日 lxml 实测双格式全，license 零新定性；③**pro/standard 成对入库**让云深处线也具备变体谱系叙事，四厂商线各有过硬质检形态；④21R 结构直证（lxml↔官网逐位）。若审核台倾向变体矩阵续作，B（Revo2Hand 53R）为合格替补。
+全部零修复如实披露（协议③）；"同名不同物"作为对账新形态第二例与 WujiHand 第一例并列入档——两例合观（部分同物+末端新增 vs 名级全集子集+物理重做）构成变体质检的完整方法谱系；S6 新第一如实入序列。
 
 【文件路径】
-- SOURCE：`models/deeprobotics_dr02_std/SOURCE.md`（S0 产物，状态=待审核台确认）
-- 侦察件（不入库）：`workspace/m11_recon/`（dr_tree.json、dr02_std.urdf/.xml 原件、解析脚本）
-- 上游：`DeepRoboticsLab/deep_robotics_model@530e01a5`（pro 对照=在库 `models/deeprobotics_dr02/`）
-- 规程参照：PIPELINE.md §8 协议②；R44 变体三条件先例（待裁是否沿用）；R46 裁定②
+- 模型页：`models/deeprobotics_dr02_std/README.md`（披露 5 节）；pro 互链：`models/deeprobotics_dr02/README.md`（三处）
+- SOURCE：`models/deeprobotics_dr02_std/SOURCE.md`（R47 已批状态）；LICENSES.md 复指行
+- 报告：`models/deeprobotics_dr02_std/reports/`（S1/S2/S3/S4/S6 全套）；截图 `images/preview-deeprobotics_dr02_std-v1.png`
+- pipeline：`pipeline/configs/deeprobotics_dr02_std.json`（新增，零改码——N2 备案 DEVLOG 同日）
+- 顶层 README：收录行/披露索引/M12 表/预览链接；对账脚本 `workspace/m11_recon/dr02_std_vs_pro.py`（侦察件不入库）

@@ -1,7 +1,7 @@
 # SOURCE — deeprobotics_dr02_std 来源与 License 核对记录（S0 产物）
 
-> **状态：待审核台确认（协议②送审中，2026-10-25）——S0 license 门未关闭，S1 未启动。**
-> 核对：写码工作台 · 2026-10-25 · 取证方式 = GitHub API 活源（M11 recon 两仓树 + Standard 两侧原件 base64 落 recon）+ lxml 解析器权威口径（R34 规程）；M12 选型背景与候选对比见 REVIEW-REQUEST.md（本次送审件）。
+> **状态：R47 已批（2026-10-25，四决策点全批+变体三条件跨厂商沿用获裁+附加条款"网格同名不同物披露段"）——S0 license 门关闭，S1 启动。**
+> 核对：写码工作台 · 2026-10-25 · 取证方式 = GitHub API 活源（M11 recon 两仓树 + Standard 两侧原件 base64 落 recon）+ lxml 解析器权威口径（R34 规程）；M12 选型背景与候选对比见 REVIEW-REQUEST.md（git 历史回溯 77b5b61），R47 结论见 REVIEW.md。R47 审核台独立实测增补：recon 原件 hash-object 与树内正本逐位同物（`bae97ce7`/`e7b41433`）；**URDF 质量总和 67.5753 kg vs 官网约 68 kg（S3 预锚）**；**网格同名不同物预警**（std 22 mesh ⊂ pro 34 名但 blob 全异，S1 禁复用 pro 网格）；**双格式网格同物交叉锚 `b644d524`**；MJCF nu=21 全驱动。
 
 ## 1. 数据源（单仓多机型，deep_robotics_model 第六件——DR02 双变体成对第二件）
 

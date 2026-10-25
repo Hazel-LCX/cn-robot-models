@@ -1,0 +1,407 @@
+{
+  "rows": [
+    {
+      "dest": "mjcf/DR02_std.xml",
+      "src": "deep_robotics_model/DR02/mjcf/standard/DR02_std.xml",
+      "kind": "mjcf",
+      "sha256": "2c9c277806c38149fd37826e6c774e4d76e46c78281f9a9d14ac5db5d6776471",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/base_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/base_link.STL",
+      "kind": "asset",
+      "sha256": "2a2872dcc3e4f64060b11dadfbf0db595a23309ae49a04a2eca62e729bd2831c",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/body.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/body.STL",
+      "kind": "asset",
+      "sha256": "43eae3b0fbc66c30d7e05e185a7d369eba9799c90bbcf77fb1aa3d9d88c6b8f9",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_ankle_x_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/left_ankle_x_link.STL",
+      "kind": "asset",
+      "sha256": "7d90e58439e03f80a8426383cb637ef8bd7eef6b5ed844ec369ebe5658f17b61",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_ankle_y_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/left_ankle_y_link.STL",
+      "kind": "asset",
+      "sha256": "f3ca68e869ceb245323f955fdb2d2c6ff572f6ad7998646bc4008da9353a83c8",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_elbow_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/left_elbow_link.STL",
+      "kind": "asset",
+      "sha256": "ea1e1b76f316ea82bc2580521cbc45f9b0f6b2790f1b762b871ef80736b8e1d4",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_hip_x_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/left_hip_x_link.STL",
+      "kind": "asset",
+      "sha256": "d94b240448300239e1dd0c24ddb4b3f5786cef205a9df5f28718be058a53f53e",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_hip_y_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/left_hip_y_link.STL",
+      "kind": "asset",
+      "sha256": "431ab984540852684c40b3851484eea8e9f151b70eafc86e256c4196936294a3",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_hip_z_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/left_hip_z_link.STL",
+      "kind": "asset",
+      "sha256": "49355eb06023c2b1046c3db6dfab821f4720837d447155bff8dd2fbe2dbb278b",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_knee_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/left_knee_link.STL",
+      "kind": "asset",
+      "sha256": "cd43df5bfe3ecb0ae384f7a4ab756e17894573c1bf29aa788eefaaba24dbfbce",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_shoulder_x_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/left_shoulder_x_link.STL",
+      "kind": "asset",
+      "sha256": "83452253efd6336f879814698bbd060836c36658dbf7b4d19bbfdd9f566cef77",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_shoulder_y_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/left_shoulder_y_link.STL",
+      "kind": "asset",
+      "sha256": "6f666b3992e56d92d0513c625f0a71f716214b68648ad363e89c399e8d12382d",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_shoulder_z_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/left_shoulder_z_link.STL",
+      "kind": "asset",
+      "sha256": "9f96bc9c9eb596dd4fd45cd528abf87ddbc3c5ef3140ba0e040d729c82a84c59",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_ankle_x_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/right_ankle_x_link.STL",
+      "kind": "asset",
+      "sha256": "7c45692e99c322070e4115c273a9c7c1f597030a684184aa89e55538394f41b7",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_ankle_y_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/right_ankle_y_link.STL",
+      "kind": "asset",
+      "sha256": "bf85178c4685ec38f883f97130186a98fb7b7bdfd9966dccd002931093a02213",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_elbow_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/right_elbow_link.STL",
+      "kind": "asset",
+      "sha256": "8934da60ac93916ca3ce8fdd34c3edbc4408b8756d39c479c130c67e36ed98ea",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_hip_x_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/right_hip_x_link.STL",
+      "kind": "asset",
+      "sha256": "afc7ee9044de406796ad8a8c9f40a4986e1ca04381978701840e3ce77af52182",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_hip_y_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/right_hip_y_link.STL",
+      "kind": "asset",
+      "sha256": "6ed1a60156c9abd3078d89f891698548ca64fb0d6b83c862f85e95aeea8334e3",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_hip_z_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/right_hip_z_link.STL",
+      "kind": "asset",
+      "sha256": "05f442c8787a7230bd5246ebcf4ec461e5178686e40a419670c90d73d6769acf",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_knee_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/right_knee_link.STL",
+      "kind": "asset",
+      "sha256": "0f96e09dc84c5e166633641ca8826bdb5bc84a26b05e570b7ae564461d008258",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_shoulder_x_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/right_shoulder_x_link.STL",
+      "kind": "asset",
+      "sha256": "904305cdfd302a17d05fa427b7a90097b2bd876271185f55f86ce7430f0f0aa6",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_shoulder_y_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/right_shoulder_y_link.STL",
+      "kind": "asset",
+      "sha256": "593ccc37be71ec63b472f988491e651da96f8e12d97937a17994bad6cd42a738",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_shoulder_z_link.STL",
+      "src": "deep_robotics_model/DR02/mjcf/standard/meshes/right_shoulder_z_link.STL",
+      "kind": "asset",
+      "sha256": "d4bd38248979278ffc6cfe6d13c3effbd6926240d6985aac1a22936f571d1034",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/DR02-std.urdf",
+      "src": "deep_robotics_model/DR02/urdf/standard/DR02-std.urdf",
+      "kind": "urdf",
+      "sha256": "258f60f21c8f1d51642eb6d247f1d1ce4a1546eb567f271a45d61899834d6e87",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/base_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/base_link.STL",
+      "kind": "mesh",
+      "sha256": "2a2872dcc3e4f64060b11dadfbf0db595a23309ae49a04a2eca62e729bd2831c",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/body.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/body.STL",
+      "kind": "mesh",
+      "sha256": "43eae3b0fbc66c30d7e05e185a7d369eba9799c90bbcf77fb1aa3d9d88c6b8f9",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_ankle_x_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/left_ankle_x_link.STL",
+      "kind": "mesh",
+      "sha256": "7d90e58439e03f80a8426383cb637ef8bd7eef6b5ed844ec369ebe5658f17b61",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_ankle_y_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/left_ankle_y_link.STL",
+      "kind": "mesh",
+      "sha256": "f3ca68e869ceb245323f955fdb2d2c6ff572f6ad7998646bc4008da9353a83c8",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_elbow_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/left_elbow_link.STL",
+      "kind": "mesh",
+      "sha256": "ea1e1b76f316ea82bc2580521cbc45f9b0f6b2790f1b762b871ef80736b8e1d4",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_hip_x_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/left_hip_x_link.STL",
+      "kind": "mesh",
+      "sha256": "d94b240448300239e1dd0c24ddb4b3f5786cef205a9df5f28718be058a53f53e",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_hip_y_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/left_hip_y_link.STL",
+      "kind": "mesh",
+      "sha256": "431ab984540852684c40b3851484eea8e9f151b70eafc86e256c4196936294a3",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_hip_z_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/left_hip_z_link.STL",
+      "kind": "mesh",
+      "sha256": "49355eb06023c2b1046c3db6dfab821f4720837d447155bff8dd2fbe2dbb278b",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_knee_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/left_knee_link.STL",
+      "kind": "mesh",
+      "sha256": "cd43df5bfe3ecb0ae384f7a4ab756e17894573c1bf29aa788eefaaba24dbfbce",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_shoulder_x_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/left_shoulder_x_link.STL",
+      "kind": "mesh",
+      "sha256": "83452253efd6336f879814698bbd060836c36658dbf7b4d19bbfdd9f566cef77",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_shoulder_y_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/left_shoulder_y_link.STL",
+      "kind": "mesh",
+      "sha256": "6f666b3992e56d92d0513c625f0a71f716214b68648ad363e89c399e8d12382d",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_shoulder_z_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/left_shoulder_z_link.STL",
+      "kind": "mesh",
+      "sha256": "9f96bc9c9eb596dd4fd45cd528abf87ddbc3c5ef3140ba0e040d729c82a84c59",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_ankle_x_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/right_ankle_x_link.STL",
+      "kind": "mesh",
+      "sha256": "7c45692e99c322070e4115c273a9c7c1f597030a684184aa89e55538394f41b7",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_ankle_y_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/right_ankle_y_link.STL",
+      "kind": "mesh",
+      "sha256": "bf85178c4685ec38f883f97130186a98fb7b7bdfd9966dccd002931093a02213",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_elbow_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/right_elbow_link.STL",
+      "kind": "mesh",
+      "sha256": "8934da60ac93916ca3ce8fdd34c3edbc4408b8756d39c479c130c67e36ed98ea",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_hip_x_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/right_hip_x_link.STL",
+      "kind": "mesh",
+      "sha256": "afc7ee9044de406796ad8a8c9f40a4986e1ca04381978701840e3ce77af52182",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_hip_y_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/right_hip_y_link.STL",
+      "kind": "mesh",
+      "sha256": "6ed1a60156c9abd3078d89f891698548ca64fb0d6b83c862f85e95aeea8334e3",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_hip_z_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/right_hip_z_link.STL",
+      "kind": "mesh",
+      "sha256": "05f442c8787a7230bd5246ebcf4ec461e5178686e40a419670c90d73d6769acf",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_knee_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/right_knee_link.STL",
+      "kind": "mesh",
+      "sha256": "0f96e09dc84c5e166633641ca8826bdb5bc84a26b05e570b7ae564461d008258",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_shoulder_x_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/right_shoulder_x_link.STL",
+      "kind": "mesh",
+      "sha256": "904305cdfd302a17d05fa427b7a90097b2bd876271185f55f86ce7430f0f0aa6",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_shoulder_y_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/right_shoulder_y_link.STL",
+      "kind": "mesh",
+      "sha256": "593ccc37be71ec63b472f988491e651da96f8e12d97937a17994bad6cd42a738",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_shoulder_z_link.STL",
+      "src": "deep_robotics_model/DR02/urdf/standard/meshes/right_shoulder_z_link.STL",
+      "kind": "mesh",
+      "sha256": "d4bd38248979278ffc6cfe6d13c3effbd6926240d6985aac1a22936f571d1034",
+      "traceable": true,
+      "blob_parity": true
+    }
+  ],
+  "checks": [
+    {
+      "check": "s4:traceability",
+      "status": "PASS",
+      "detail": "46 个 raw 源入库件三锚全过（SHA256 命中 manifest 同路径行 + hash-object 命中上游 ls-tree@pin blob id）"
+    },
+    {
+      "check": "s4:mesh-split-decision",
+      "status": "PASS",
+      "detail": "URDF 侧 22 处引用 → 22 个物理网格 vs MJCF 侧 22 个，两侧同哈希（同源同内容，STL 同格式）——分目录落位以保持各自引用协议结构（不改官方一字节，保持官方 meshdir/相对引用结构，记录在案）"
+    },
+    {
+      "check": "s4:dae-dir-parity",
+      "status": "SKIP",
+      "detail": "本模型 urdf 无 dae/ 与 meshes/ 双目录结构（G1 为 meshes/ 单池），R3-D3 判定不适用"
+    },
+    {
+      "check": "s4:coverage",
+      "status": "WARN",
+      "detail": "raw 全量 133（除 .git/manifest）= 根级及中间层 4 + 目标子目录 129；子目录 129 全覆盖 = 入库唯一源 46 + 排除 3（其中 meshes/ 冗余 0）（未覆盖：['deep_robotics_model/DR02/mjcf/pro/meshes/base_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/body.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/head_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/left_ankle_x_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/left_ankle_y_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/left_elbow_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/left_hand_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/left_hip_x_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/left_hip_y_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/left_hip_z_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/left_knee_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/left_shoulder_x_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/left_shoulder_y_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/left_shoulder_z_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/left_wrist_x_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/left_wrist_y_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/left_wrist_z_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/neck_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/right_ankle_x_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/right_ankle_y_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/right_elbow_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/right_hand_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/right_hip_x_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/right_hip_y_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/right_hip_z_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/right_knee_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/right_shoulder_x_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/right_shoulder_y_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/right_shoulder_z_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/right_wrist_x_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/right_wrist_y_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/right_wrist_z_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/waist_x_link.STL', 'deep_robotics_model/DR02/mjcf/pro/meshes/waist_z_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/base_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/body.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/head_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/left_ankle_x_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/left_ankle_y_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/left_elbow_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/left_hand_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/left_hip_x_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/left_hip_y_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/left_hip_z_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/left_knee_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/left_shoulder_x_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/left_shoulder_y_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/left_shoulder_z_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/left_wrist_x_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/left_wrist_x_link_simplified.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/left_wrist_y_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/left_wrist_z_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/neck_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/right_ankle_x_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/right_ankle_y_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/right_elbow_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/right_hand_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/right_hip_x_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/right_hip_y_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/right_hip_z_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/right_knee_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/right_shoulder_x_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/right_shoulder_y_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/right_shoulder_z_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/right_wrist_x_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/right_wrist_x_link_simplified.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/right_wrist_y_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/right_wrist_z_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/waist_x_link.STL', 'deep_robotics_model/DR02/urdf/pro/meshes/waist_z_link.STL', 'deep_robotics_model/DR02/usd/pro/DR02-pro.usd', 'deep_robotics_model/DR02/usd/pro/configuration/DR02-pro_base.usd', 'deep_robotics_model/DR02/usd/pro/configuration/DR02-pro_physics.usd', 'deep_robotics_model/DR02/usd/pro/configuration/DR02-pro_robot.usd', 'deep_robotics_model/DR02/usd/pro/configuration/DR02-pro_sensor.usd', 'deep_robotics_model/DR02/usd/standard/DR02-std.usd', 'deep_robotics_model/DR02/usd/standard/configuration/DR02-std_base.usd', 'deep_robotics_model/DR02/usd/standard/configuration/DR02-std_physics.usd', 'deep_robotics_model/DR02/usd/standard/configuration/DR02-std_robot.usd', 'deep_robotics_model/DR02/usd/standard/configuration/DR02-std_sensor.usd']）——算式按源件口径平账（F1 教训）"
+    },
+    {
+      "check": "s4:recheck-mjcf",
+      "status": "PASS",
+      "detail": "入库后 mjcf/DR02_std.xml 编译通过：nbody=25 ngeom=52 nmesh=22（官方相对引用结构保持）"
+    },
+    {
+      "check": "s4:recheck-urdf",
+      "status": "PASS",
+      "detail": "入库后 URDF yourdfpy 解析通过：24 links（relative（./ 前缀）——meshes/ 与 urdf 同目录（分目录形态））"
+    }
+  ],
+  "total_bytes": 28071926,
+  "physical_files": 46,
+  "non_raw": []
+}

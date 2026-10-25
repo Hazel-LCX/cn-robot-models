@@ -5,7 +5,8 @@
 > **管道预览页**渲染截图（`?model=deeprobotics_dr02`）——模型文件即本页所述入库件，零外网依赖；
 > 同仓第三机型、**本库第 4 个人形机型**（G1/X2/T1 之后）与**云深处首个人形**、**1.8 m 级库内最高**；
 > 选型证据=官网逐部位 DoF 分解与仓库配置逐位闭合（历次最强）；
-> **包围盒 y [0.000, 1.792] ↔ 官网站立尺寸 1800 mm（−8 mm 零位/标称姿态差）**——人形模型首个身高官方对账点。
+> **包围盒 y [0.000, 1.792] ↔ 官网站立尺寸 1800 mm（−8 mm 零位/标称姿态差）**——人形模型首个身高官方对账点；
+> **Standard 平替变体已入库（M12）**：[deeprobotics_dr02_std](../deeprobotics_dr02_std/README.md)（21R，网格同名不同物+全量对账见其披露 1/2）。
 
 ## Provenance（来源与授权）
 
@@ -15,7 +16,7 @@
 | License | **BSD-3-Clause**（整仓单 license，与 M2/M5 快照**逐字节同物** `cdc6c065`，R28 三重同物全验无新定性）。原文快照随文件入库：`LICENSE-upstream-deep_robotics_model.txt`；版权行 `Copyright (c) 2024, DeepRoboticsLab`（快照逐字，N1） |
 | 官方性验证 | **继承 M2/M5 双路径全中**（同仓同 org，R14/R25 两轮在案）；官网 DR02 产品页（detail/5.html，"全球首款行业级全天候人形机器人"，静态 HTML 原件 148,398 B 落 evidence——**R28 轻度口径处置：sessionId 令牌脱敏 + 服务端字节保留**，详见口径注记）。详见 [SOURCE.md](SOURCE.md) |
 | 入库对账 | **70 物理件 / 59.8 MB，三锚全过**（models↔manifest↔上游 blob id）+ 1 质检截图（S5 自产，不入三锚）；Pro 侧网格分目录（urdf/meshes 36 + mjcf/meshes 34，两侧同哈希）；excluded 3（fix_joints 锁死变体 + Standard 平替整组）——[S4-package.md](reports/S4-package.md) |
-| 配对 | `DR02/urdf/pro/DR02-pro.urdf`（40 link / 31R+8F）↔ `DR02/mjcf/pro/DR02_pro.xml`（41 body/32 joint）——**官网 DoF 分解逐位背书**：主动 31 = 单臂 7×2 + 单腿 6×2 + 腰 3 + 头 2；Standard（21R/68kg）平替整组留 M6+，fix_joints 锁死变体不入库只记录 |
+| 配对 | `DR02/urdf/pro/DR02-pro.urdf`（40 link / 31R+8F）↔ `DR02/mjcf/pro/DR02_pro.xml`（41 body/32 joint）——**官网 DoF 分解逐位背书**：主动 31 = 单臂 7×2 + 单腿 6×2 + 腰 3 + 头 2；**Standard 平替（21R/68kg）已于 M12 经 R47 协议②入库**（[deeprobotics_dr02_std](../deeprobotics_dr02_std/README.md)——网格同名不同物+名级全集子集对账见其披露 1/2），fix_joints 锁死变体不入库只记录 |
 | 引用协议 | URDF **relative（`./meshes/` 显式前缀，36 处有效引用 → 34 物理件，大小写失配 0，scale 双侧 0）**；MJCF **meshdir 相对引用**（分目录自有池，closure 零改动落位）——**本库首个 collision 引用 mesh 的模型**（2 处，复用 visual 文件） |
 
 ## 使用
@@ -87,6 +88,7 @@ STL 34 件（物理文件）统一中性着色；断网可用（42 资源全本�
 
 - 官网 DR02 Pro 参数表（`evidence/official-dr02-spec-page.html` 原件，sessionId 已脱敏）：
   整机重量（含电池）约 78 kg、站立尺寸约 1800×558×400 mm、主动自由度 31（单臂 7×2/单腿 6×2/腰 3/头 2）、
-  持续负载 10 kg、IP66；Standard 版（21 DoF/68 kg）不入库只记录（M6+ 平替）。
+  持续负载 10 kg、IP66；Standard 版（21 DoF/68 kg）**已于 M12 入库**（[deeprobotics_dr02_std](../deeprobotics_dr02_std/README.md)，
+  R47 三条件跨厂商沿用；其余变体留池每件协议②）。
 - 上游漂移监控：pin `530e01a5`（与 M5 同 HEAD，S1 对账零漂移）；活跃仓，后续对账以本 pin 为准。
 - 同仓其余机型与 booster K1/T2 线为 M7+ 候选，事实档案见 `workspace/m5_recon/`、`workspace/m6_recon/`（侦察件不入库）。

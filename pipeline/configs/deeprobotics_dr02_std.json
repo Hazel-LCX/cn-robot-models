@@ -1,0 +1,109 @@
+{
+  "model": "deeprobotics_dr02_std",
+  "format_source": "official",
+  "sources": [
+    {
+      "name": "deep_robotics_model",
+      "repo": "DeepRoboticsLab/deep_robotics_model",
+      "pin": "530e01a5d2ceb6007f8790f1a7e11ee7389fb981",
+      "subdir": "DR02",
+      "license_path": "LICENSE.txt",
+      "note": "M12：云深处 DR02 Standard 平替（1.7m 级人形 21R/约68kg，第十三模型/云深处线首件变体/变体矩阵第二件）——R47 正门批准，变体三条件跨厂商沿用（R44 WujiHand 先例同款：谱系首行+pro 页互链/LICENSES 变体件口径行/后续变体留池每件协议②）；license 同仓复指第六件零新定性（cdc6c065 与 Lite3/M20/DR02/M20_Piper/X30 逐字节同物，R47 三方坐实）；subdir=DR02 整树（M6 同款），pro 侧与 fix_joints 由 excluded 排除（角色互换：M6 排 standard、本件排 pro）；**R47 网格同名不同物预警：std 22 mesh 与 pro 同名但 blob 全异——S1 整组收 std 侧，禁复用 pro 网格**；双格式网格同物交叉锚 b644d524（上游 urdf/standard/meshes 与 mjcf/standard/meshes 子树 sha 同）"
+    }
+  ],
+  "s2": {
+    "urdf": {
+      "source": "deep_robotics_model",
+      "rel": "DR02/urdf/standard/DR02-std.urdf",
+      "package": "DR02",
+      "package_root": "DR02",
+      "ref_style": "relative",
+      "note": "R47 实测：22 引 './meshes/X.STL' 前缀（pro 同款）→22 唯一池 22 全收零未收；scale 0；lxml 权威 24 link/23 joint=21R+2F 无 floating（21=腰 1+臂 4×2+腿 6×2，与 M6 官网口径逐位复现——R47 审核台 ElementTree 独立复现）；mass 22 段 min 0.697/max 21.337 零质量 0，**总和 67.5753 kg（R47 预锚）**"
+    },
+    "mjcf": {
+      "source": "deep_robotics_model",
+      "model_rel": "DR02/mjcf/standard/DR02_std.xml",
+      "scene_rel": "DR02/mjcf/standard/DR02_std.xml"
+    },
+    "notes": {}
+  },
+  "s3": {
+    "official": {
+      "mass_kg": 68.0,
+      "tolerance": 0.1,
+      "evidence": "官网 DR02 Standard 口径「约 68 kg」「21 DoF」（M6 双配置对比取证在档——R47 裁定④复用不重复取证，原件 models/deeprobotics_dr02/evidence/official-dr02-spec-page.html）；21R 分解=腰 1+臂 4×2+腿 6×2 与 URDF lxml 权威逐位复现（R47 直证）",
+      "caliber": "官网 Standard 标称口径（整机，与 pro 同口径系）仅 sanity；**R47 预锚=审核台实测 URDF 总和 67.5753 kg （−0.6% 预期 S3 复核）**；**变体对账真基准=在库 pro（deeprobotics_dr02，78kg 级不同整机不可直比质量，对账限结构层：关节名/类型/轴/限位/origin 逐位+共享件名级拓扑）**——R47 附加条款：变体对账必须含**网格同名不同物披露段**（std 22 mesh ⊂ pro 34 名 shared 但 blob 全异、尺寸方向不一非单侧轻量化）",
+      "note": "身高对账：standard 官网身高无独立取证（M6 档未含）——S5 bbox 如实记录不作对账断言"
+    },
+    "sanity": {
+      "ratio_range": [
+        0.005,
+        0.5
+      ],
+      "axis_tolerance": 1e-06,
+      "mass_diff_warn": 0.02
+    },
+    "cross_alias": {},
+    "notes": {
+      "joint_range": "注：官网 DoF=21（腰 1+臂 4×2+腿 6×2，M6 取证复用）↔ URDF 21R 逐位；关节级扭矩/限位官网未公布——纯体检；变体对账=R47 附加条款（网格同名不同物段必含）+ 名级拓扑对账（与 WujiHand 部分同物不同=对账新形态第二例）",
+      "upstream_png": "DR02/urdf/pro/ 与 mjcf/pro/ 无图片资产（S1 实测）——S3 C1 模板 png 提示不适用"
+    }
+  },
+  "s4": {
+    "urdf": [
+      {
+        "src_rel": "DR02/urdf/standard/DR02-std.urdf",
+        "dest": "urdf/DR02-std.urdf"
+      }
+    ],
+    "urdf_meshes": {
+      "package": "DR02",
+      "dest_root": "urdf",
+      "note": "relative（./ 前缀，pro 同款）：urdf 位于 urdf/standard/ 子目录、meshes/ 同级；std 侧 22 池=22 唯一全收零未收（R47 预记）；**网格为 std 侧 blob，禁复用 pro（R47 预警）**"
+    },
+    "mjcf": [
+      {
+        "src_rel": "DR02/mjcf/standard/DR02_std.xml",
+        "dest": "mjcf/DR02_std.xml"
+      }
+    ],
+    "mjcf_assets": {
+      "src_rel": "DR02/mjcf/standard/meshes",
+      "dest": "mjcf/meshes",
+      "mode": "closure",
+      "note": "MJCF meshdir 相对 mjcf/standard/ 目录、自有 meshes/ 池；closure 零改动落位；与 urdf/standard/meshes 子树 sha 同 b644d524（R47 交叉锚）→两侧同哈希预期"
+    },
+    "images": [],
+    "recheck": {
+      "mjcf": "mjcf/DR02_std.xml",
+      "urdf": "urdf/DR02-std.urdf",
+      "urdf_mesh_dir": "urdf",
+      "note": "relative（./ 前缀）——meshes/ 与 urdf 同目录（分目录形态）"
+    },
+    "excluded": [
+      {
+        "src": "deep_robotics_model/DR02/urdf/pro/DR02-pro.urdf",
+        "why": "在库 pro 主配对（models/deeprobotics_dr02）——R47 裁定④排除（M6 排 standard 的角色互换）"
+      },
+      {
+        "src": "deep_robotics_model/DR02/urdf/pro/DR02-pro_fix_joints.urdf",
+        "why": "锁死变体（M6 已裁不入库随组记录）——R47 裁定④同款"
+      },
+      {
+        "src": "deep_robotics_model/DR02/mjcf/pro/DR02_pro.xml",
+        "why": "在库 pro 主配对 MJCF 侧——R47 裁定④排除"
+      }
+    ],
+    "note": "DR02/ 144 目录项（3 urdf+2 xml+114 mesh 分两侧+usd，R47 与 M6 留档逐位复现）；pro 侧 meshes（70 件）与 usd/ 仓级件走 coverage 未覆盖平账（M6 同款）；std 侧两格式网格 blob 同物（b644d524）→唯一源 24=1 urdf+1 xml+22 mesh 预期，物理落位 46 件"
+  },
+  "s5": {
+    "viewport": "humanoid",
+    "note": "1.7m 级双足人形——humanoid 机位；21 关节滑条数=S5 实测；v11 页头标签现成（R44 改码窗口已清账，本件零改码预期）"
+  },
+  "s6": {
+    "warmup_steps": 100,
+    "bench_steps": 10000,
+    "repeats": 5,
+    "scenario": "固定 qpos0、纯重力、无控制器（人形站立初始姿态，测引擎步进吞吐，不掺控制变量）；**R32/R41/R42 纪律在案：展幅异常先口径核对（连续 vs 重置）+对照实验，归因开放不作断言**；连续口径与十二模型序列同法（R42 定案）"
+  }
+}
