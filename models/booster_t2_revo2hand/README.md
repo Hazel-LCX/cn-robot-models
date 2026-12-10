@@ -36,7 +36,7 @@
 | License | **BSD-3-Clause**（整仓单 license 同仓复指**第五件**：`LICENSE` blob `d7a14af3…`，1,502 B，与 T1/K1/T2/WujiHand 四件逐字节同物，零新定性——R55 裁定 2）。原文快照随文件入库：`LICENSE-upstream-booster_assets.txt`（sha256 `056db8cc…` 同物）；版权行 `Copyright (c) 2025, BoosterRobotics` |
 | 官方性验证 | **A4 同仓链条第五件继承**；官网 T2"末端执行器：默认/夹爪/灵巧手"选项=变体官方背书（M8 活源原件复指，不重复取证）。详见 [SOURCE.md](SOURCE.md) |
 | 入库对账 | **148 物理文件 / 125.6 MB，三锚全过**；**87 目录件 = 入库唯一源 75 + 排除 0**；**12 件池内未引**（平账逐件列名，见披露 4）；双侧 73 网格同哈希分目录落位——[S4-package.md](reports/S4-package.md) |
-| 配对 | `T2_31dof_Revo2Hand.urdf`（79L/78J=**53R+25F**，无 floating）↔ `T2_31dof_Revo2Hand.xml`（**55 body / 54 joint = 1 free + 53 hinge，nu=53 全驱动，nq=60**） |
+| 配对 | `T2_31dof_Revo2Hand.urdf`（79L/78J=**53R+25F**，无 floating）↔ `T2_31dof_Revo2Hand.xml`（**55 body（MuJoCo nbody，**含世界坐标系**；不含为 54，与三体对照表同口径）/ 54 joint = 1 free + 53 hinge，nu=53 全驱动，nq=60**） |
 | 引用协议 | URDF `meshes/` 前缀（扁平池，**无子目录**，与 S10_Piper 的 `meshes/piper/` 不同）；MJCF meshdir `meshes/`；URDF `scale` 属性 0 |
 
 ## 使用
