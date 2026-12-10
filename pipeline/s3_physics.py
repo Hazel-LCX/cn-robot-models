@@ -114,10 +114,12 @@ def check_mass_total(results, tag, total, official):
     if official.get("mass_bound") == "upper":
         limit = official["mass_kg"]
         ok = total <= limit
+        # 文案按判定分向：达标写"低于上限 x"，超限写"超出上限 x"（R59 小瑕疵修正，判据不变）
+        margin = (f"低于上限 {limit - total:.2f} kg" if ok
+                  else f"**超出上限 {total - limit:.2f} kg**")
         add(results, f"{tag}:mass-total", "PASS" if ok else "WARN",
-            f"{total:.3f} kg ≤ 官方上限 {limit} kg（**单侧上限口径，非 ± 容差双侧验收**；"
-            f"低于上限 {limit - total:.2f} kg）" + ("" if ok else "——**超出上限**")
-            + f"；口径：{official['caliber']}")
+            f"{total:.3f} kg {'≤' if ok else '>'} 官方上限 {limit} kg（**单侧上限口径，非 ± 容差双侧验收**；"
+            f"{margin}）" + f"；口径：{official['caliber']}")
         return
     if official.get("mass_kg") is None:
         # 通用精化（M13/N2）：缺失原因可由 config 显式声明（如"复合体无官方专属口径"），
