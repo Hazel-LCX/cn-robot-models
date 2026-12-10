@@ -1224,3 +1224,93 @@ R5 原三项（README 定稿 / LICENSES-SOURCE 一致 / .gitattributes clone 验
 **总账**：M11 两审一次过（R44 协议②正门升格 → R45 全链 → R46 终查）。**库里程碑：四厂商十二模型全量在线**——变体矩阵首件入库、"变体对账新形态"（基座逐位+共享 link 全量+池外件身份）实践完成、两件真发现（ankle_pitch 限位分歧/wrist_roll 轻量化）成为"变体≠复制品"的实质证据；S6 十二点序列 4,997~110,257 跨 22 倍，复杂度主导叙事贯穿。本日（10-25）R41~R46 六审：一次决策点驳回、一次根因定案、一次正门升格——审核密度与方法论产出均为建库以来最高。四十六审，行为越界累计为零。
 
 ---
+
+## R47 · 协议②（M12 选型 + S0 license 门）：DR02 Standard 平替定案——变体三条件跨厂商沿用获裁（附"同名不同物"预警），四决策点全批，S1 放行（2026-10-25 · 审核台）
+
+**送审**：REVIEW-REQUEST 顶部（M12 启动门=R46 裁定②执行件）；SOURCE S0 骨架 `models/deeprobotics_dr02_std/SOURCE.md`；侦察件 `workspace/m11_recon/`（不入库）。前置：M11 已 R46 闭环，本轮并入收官 push 终查（文末）。
+
+**独立实测（全部自跑，零采信送审数字）**：
+- **上游活源**：`deep_robotics_model` head 今日实测仍=`530e01a5`（M5 pin 以来零漂移，pin==head）；license 端点 LICENSE.txt blob=`cdc6c065…`（1,502 B）在线；树@pin recursive **422 件 truncated=False**。
+- **双文件锚**：recon 原件 `git hash-object --no-filters`——`dr02_std.urdf`=`bae97ce7…` = 树内 `DR02/urdf/standard/DR02-std.urdf`（26,125 B）✓；`dr02_std.xml`=`e7b41433…` = 树内 `DR02/mjcf/standard/DR02_std.xml`（21,705 B）✓。recon 与上游正本字节逐位同物。
+- **license 六件同物链**：在库 Lite3/M20/DR02/M20_Piper/X30 五件快照 hash-object 全=`cdc6c065…`，加上游活源端点+树内 LICENSE.txt 三方一致——第六件复指成立，零新定性。
+- **解析器权威**（审核台自写 ElementTree 脚本跑在锚定字节上；工作台 lxml 数字零采信）：URDF **24 link / 23 joint = 21R + 2F，零 floating**；21R = 腿 6×2 + 臂 4×2 + 腰（waist_z）1 由关节名直证；mass **22 段 min 0.697075 / max 21.337219、零质量段 0**（另查"无 value 属性"mass 标签=0——R44 多行属性教训的自查项）；**URDF 质量总和 67.5753 kg vs 官网"约 68 kg"**（M6 在档取证复用）= S3 预锚；mesh **22 引→22 唯一，全 `./meshes/` 前缀**；MJCF **24 body / 21 joint 全 hinge / 21 actuator（nu=21 全驱动）**，meshdir 相对 `meshes/`，MJCF mesh 件集 = URDF 件集（22/22 同物）。
+- **pro 对照**（在库 M6 件重解析）：40 link / 39 joint = **31R + 8F**——送审"pro=31R"✓，M6 旧档复现。
+- **网格闭合预警（审核台新发现，S1/S3 必读）**：std 22 mesh **文件名 ⊂ pro 34 唯一名（shared 22 / std-only 0 / pro-only 12）但 blob 全异**——同名不同物（例：base_link std 862,134 B `c4fa84e3` vs pro 1,745,634 B `0758d0ee`；std 侧有更大件如 left_shoulder_z 1,342,484 vs 1,015,884，**非单侧轻量化**）。裁定影响：**S1 须整组收上游 std 侧 22 件，禁复用在库 pro 网格**；S3 变体对账 = 名级拓扑对账 + blob 全异披露（与 WujiHand"部分同物"不同，对账新形态第二例）。附赠锚点：上游 `urdf/standard/meshes` 与 `mjcf/standard/meshes` 子树 sha 同为 `b644d524`——两格式网格字节同物，S1 免费交叉锚。
+- **结构算术**：DR02/ 子树 144 项 = 3 urdf + 2 xml + 114 mesh（36+34+22+22）与 M6 留档逐位复现；standard 侧自包含（urdf 侧 24 树内件 = 1 urdf + 1 meshes 树节点 + 22 mesh）。
+
+**四决策点裁定**：
+1. **选型 A = DR02 Standard 批准**：双格式自包含全锚定 + 21R 结构直证 + 质量总和命中官网口径 + license 零新考 + 变体对账跨厂商迁移（R46 总账方向首件执行）+ 池 22/22 全闭。B（Revo2Hand 53R）合格替补留池；C/D（M20S/S10）与 M20 拓扑重复留池。
+2. **license 复指确认**：六件同物链三方坐实；S7 加复指行（措辞注明变体件口径，随裁定③）。
+3. **变体三条件沿用获裁**：与 R44 WujiHand 先例结构同型（同仓同 license + 主版在库 + 上游官方并列发布形态；pro/standard 同处 `DR02/` 子树，亲缘比 T2→WujiHand 跨目录更近）。三条件照抄代入：①模型页谱系首行 + pro 页互链；②LICENSES 复指行注明变体件口径（云深处线首件变体行）；③后续变体留池每件协议②（Revo2/YS/M20S/S10 等仍在池）。命名 `deeprobotics_dr02_std` 批准（主版无后缀+变体后缀 = booster_t2→booster_t2_wujihand 同款先例）。**附加条款（本裁新增）：S3 变体对账必须包含"网格同名不同物"披露段**（见预警）。
+4. **S1 范围预记确认**：urdf 侧 `DR02/urdf/standard/` 整组（1+22）+ mjcf 侧 `DR02/mjcf/standard/`（1+22），两格式 mesh blob 应逐位同物（b644d524 交叉锚）；excluded = pro 侧（在库）、`DR02-pro_fix_joints.urdf`（M6 已裁锁死变体不入库随组记录）、usd/根级仓级件（先例同款）；S1 时对账 head（pin 机制免疫）；S3 官方基准复用 M6 在档取证（21 DoF / 约 68 kg）不重复取证。
+
+**越界检查**：`models/deeprobotics_dr02_std/` 仅 SOURCE.md 一件（S0 骨架，S1 未启动）✓；侦察件在 workspace 未入库 ✓；工作区净、本地领先 2（77b5b61 送审 + 466a4ca 台账）待随队 ✓。
+
+**收官 push 终查（并入本轮）**：远端 `56d7233`（ls-remote）@ **94**（API Link rel=last 实测 = 89+5 预言逐位命中）；远端 REVIEW.md R43/R44/R45/R46 全 = 1（R46 手迹随 cc07849 上线，R13 专项闭合）、R47 = 0（本节待随队）✓。M11 全流程（R44 正门升格→R45 全链→R46 终查→收官 push）终账坐实。
+
+**结论：协议②通过——M12 = deeprobotics_dr02_std（DR02 Standard 平替；第十三模型、云深处线首件变体、变体矩阵第二件）S1 放行。**
+
+## R48 · 协议⑤（M12 全链 S1–S7）：DR02 Standard 全数字过硬——四决策点全批+push 放行；流程异常一件入档：R47 标注被顶替丢失未入库（立规：手迹落库先于送审顶替）（2026-10-25 · 审核台）
+
+**送审**：REVIEW-REQUEST 顶部（f1881cd 全链+ff7eb41 台账，本地领先 4、main=98）；R47 放行后全链一次推进件。
+
+**独立实测（全部自跑，零采信送审数字）**：
+- **git 层**：f1881cd = 65 files/+2,193 行，pipeline/ 范围内**仅 +configs/deeprobotics_dr02_std.json（109 行）——N2 零改码 TRUE**；ff7eb41 仅 DEVLOG +2 行；模型目录 60 件（46 物理+14 文档报告）结构合规；工作区净（仅本台 R47 手迹 REVIEW.md 未提交——见流程异常）。
+- **四链锚（审核台自写脚本 `_audit_r48.py`，哈希全自算）**：46 物理文件 **git blob ↔ 上游树@pin ↔ S1-manifest sha256 三方逐位，46/46 零失配**；**双格式网格交叉同物 22/22**（b644d524 交叉锚实证）；license **sha256=`6bc5967b…` 与 pro 快照同+manifest 行命中+git blob=`cdc6c065`** 四方一致；树 422 件（本台 R47 当日活源拉取件复核）。
+- **物理复现（mujoco 3.15 编译）**：**nbody=25/njnt=22/nq=28/nu=21/ngeom=52/nmesh=22/dt=0.002 七计数全中**；1 无名 freejoint+21 hinge；**逐 body 质量 22/22 精确相等、双侧总量同值 67.5753**（vs 官网 68 −0.6%，R47 预锚逐位）；**COM 逐 body 最大分量差 0.00e+00、21 对轴差 0.00e+00**——"交叉对账史上最净"独立坐实；无惯量 2 link=IMU 座、无 collision 6 link（名单与 S3 WARN 行一致）、collision 全基元 cylinder 22/box 5/sphere 3/mesh 0 全中；补核披露 3 新数：**effort 21 关节 min 50（ankle_x ×2）/max 363（hip_x/y+膝 ×6）** 与"50~363 N·m"逐位；**pro collision-mesh 恰 2 处**（"pro 首个混合、std 回归全基元"成立）。
+- **变体对账复算（对账第二例全量三层）**：名级三域 **std-only 全 0**（关节 23⊂39、link 24⊂40、mesh 22⊂34），pro-only 16 关节分解直证（**neck_y/z+waist_x/y+wrist ×6=10 活动 + hand ×2+d435 ×3+lidar=6 fixed**，与"头 2+腰 2+腕 6+fixed 6"逐位）；**mass 重称恰 8 处**（body 21.3372 vs 19.4555 等）、**inertial origin 重移恰 12 处**、joint origin 差 3 处中 **waist_z z 0.29 vs 0.176=0.114 m=11.4 cm 精确**、shoulder_y 0.2349 vs 0.235=1e-4 舍入双侧；网格尺寸方向 **std 大 4/小 14/同尺寸异物 4** 逐位。
+- **S6 复跑（连续口径对齐 s6_bench.py，R42 定案）**：**156,011 steps/s（6.4 µs/step）、展幅 25,050=16.1%**——与送审 158,221/6.3/14.3% **同带双过线**（偏差 1.4%）；超 pro 110,257 = +41.5%（送审 +44%）排序结论稳健；加载 70.7 ms 同带（送审 73.3）。
+- **S5 浏览器实测（cache-buster `cb=R48` 卫生执行）**：std 页头 **"滑条 21（21R）"**、**包围盒 y [0.000, 1.794]**、DOM 滑条计数 21 精确、单位 rad；**"30 资源 0 外网"经 performance API 独立复核**（total=30/external=0/外网域名空集——不信页面自检文案）；视觉模型判读合格（双足人形**无头**/双臂**肩 3+肘 1 无腕手**/整机闭合**无幽灵件**；其"约 23 滑条"系从 joints 数字推断，DOM 21 为权威）；**回归抽检 2/2**：pro=[0.000, 1.792]、WujiHand=[0.000, 1.413]，12 值序列与 R37→R45 历史节记载逐位同（T2 1.413/Piper 0.937/X30 0.520 趴姿对位）。
+- **S7 文档四件**：std README 谱系首行（条件①：pro 主版互链+21R 分解+1.794 同带+身高无取证不作断言）+**披露 5 节恰如声明**（披露 1 含 0 同物/尺寸方向/样例字节/b644d524 交叉锚/禁令遵守声明/**下游"网格不可互换"提示**——附加条款要求四要素全齐且有超出）；pro 页三处更新逐处在案（引言互链/配对行升格/口径注记）；LICENSES.md 变体件口径行（条件②：云深处线首件措辞+六件同物链+pin+日期）；顶层 README 收录行/披露索引/M12 表/预览链接四处在位。
+
+**四决策点裁定**：
+1. **S2/S3 全绿确认**：S2 10/0/0（本台七计数+网格闭包复现全过）；S3 10/3/0/1 WARN 处置家族先例同款（IMU 座/无 collision 6/空 body 2/SKIP 全基元不适用）——**无 FAIL 属实**（无 M11 式家族遗传件）。
+2. **R47 附加条款执行核验通过**：披露 1 达标且超出（下游影响提示为附加条款之外的加分项）；披露 2 对账数字本台三层复算全逐位——**"对账新形态第二例"与 WujiHand 第一例并列入档成立，两例合观构成变体质检方法谱系**（部分同物+末端新增 vs 名级全集子集+物理重做）。
+3. **S6 序列新第一接受**：158,221 入十三点序列为首点；本台复跑同带双过线+排序稳健；"几何简单度主导"叙事链（M6 首提→M2 定案→本件再证）成立；跨模型不可比口径不变。
+4. **R47 三条件执行核验通过**：①②③全见上（S7 文档四件）。
+
+**流程异常（本台新发现，非内容缺陷）**：**R47 已审标注被 f1881cd 顶替时丢弃、从未进入任何 commit**（466a4ca/f1881cd/工作区三处 grep 已审=0），且 REVIEW.md R47 节至今留在工作区未入库——**R47 在 git 历史零存档**。非篡改证据：REVIEW.md 未提交 diff +25 行恰为本台 R47 节原文、REVIEW.md 最后 commit 仍为 cc07849（无人代笔）。处置：①工作台手迹落库**一并收 R47+R48 两节+本标注**（随收官 push）；②**立规（下不为例条款）：手迹落库必须先于下一次送审顶替，恢复 R46 专属手迹 commit 模式**——分批纪律第三次执行在"标注半边"失手，记档不改判；③S3 报告 mass-total 行 detail 字段整段口径声明三度复贴=可读性瑕疵，数字不受影响，零修复披露即可。
+
+**越界检查**：零越界（N2 零改码、侦察件不入库、模型目录合规、无 evidence 篡改面）。
+
+**结论：协议⑤通过——M12 = deeprobotics_dr02_std 全链过关（第十三模型/云深处线首件变体/变体矩阵第二件）。push 放行：首选 a 用户亲自、b 工作台代推需回执；本地 98（领先 4）+ 手迹落库序列收官，R49 终查对账。**
+
+## R49 · 期中稽查（无送审件 · 审核台主动）：仓库 46 天原地未动、手迹完整但未入库；全库上游漂移对账——云深处仓首次漂移（M12 源文件零变动 / 在库 Lite3 与 DR02 pro 已被官方更新 / 新增 S10_Piper），unitree_ros 在库 pin 提交已从上游消失但内容锚点经 head 复验（2026-12-10 · 审核台）
+
+**触发**：用户"继续"。REVIEW-REQUEST 顶部仍为 R48 已批件——无新送审、无 push 回执，按 R11 先例转期中稽查（自占一轮；push 后终查顺延为 R50）。
+
+**冻结态核查（全部实测）**：
+- HEAD=`ff7eb41`（2026-10-25）未动；本地 98 / 远端 94；`ls-remote` 活源=`56d7233` 与本地 tracking 逐位相同（同 sha 即同对象，origin/* 可代读远端正本）；远端 REVIEW.md R45/R46 在档、**R47/R48 = 0（审核台手迹未上线）**；远端 `models/` 12 目录在线、`deeprobotics_dr02_std` = 0（M12 未上线，符合预期）。
+- 工作区仅审核台手迹：`git diff --numstat` = REVIEW.md +50 / REVIEW-REQUEST.md +2——与 10-25 落笔时（R47 25 行 + R48 节 + 标注 2 行）吻合，**46 天零改动、零丢失**；`git fsck --connectivity-only` 干净；领先 4 件（77b5b61/466a4ca/f1881cd/ff7eb41）在档。
+- 环境备注：GitHub REST 匿名限流（60 次/时）本轮触发；改走 git 协议（`ls-remote` / 无 blob 部分克隆）完成全部活源核查，不受限流影响——记为活源备用主通道。github.com 的 `compare/*.patch` 返回的是 HTML 跳转页，不可用。
+
+**全库 pin ↔ 上游 head 对账**（脚本 `_r49_drift.py` 读 config 的 repo/pin，逐仓 `ls-remote HEAD`）：
+
+| 上游仓 | 在库 pin | 现 head | 状态 |
+|---|---|---|---|
+| AgibotTech/agibot_x2_urdf | `575cc6b9` | `575cc6b9` | SAME |
+| BoosterRobotics/booster_assets | `12a97516` | `12a97516` | SAME（T1/T2/K1/WujiHand） |
+| DeepRoboticsLab/deep_robotics_model | `530e01a5`（五件）/ `75824b51`（Lite3） | `d87167d0` | **DRIFT（本 pin 周期首次）** |
+| unitreerobotics/unitree_ros | `5994d4fa`（Go2/G1 URDF 源） | `9f64f728` | **DRIFT + pin 提交失联** |
+| unitreerobotics/unitree_mujoco | `1eb6642e` | `1eb6642e` | SAME（Go2/G1 MJCF 源） |
+
+**云深处漂移定性**（上游以无 blob 部分克隆抓入审核台工作区临时裸仓，树级 `diff-tree`）：
+- 自 pin 起 **24 个提交**（2026-10-26 → 12-05），快进、无历史改写；**`LICENSE.txt` 未变**（新 head 仍 `cdc6c065`）。
+- **M12 源文件零变动**：`DR02/standard/` 两侧及 `DR02/mjcf/standard/` 不在变更清单，`DR02-std.urdf`/`DR02_std.xml` blob 在 pin 与新 head 间逐位相同（`bae97ce7`/`e7b41433`）。
+- **在库两件的上游源文件已被官方更新**（pin 机制下在库件不动）：
+  - **Lite3（M2）**：上游 10-27 "Correct Lite3 sensor mount and optical frame orientations"——在库 URDF 对新 head **+24 / −0 行**（纯新增 D435 相机、MID360 雷达、IMU 三个安装系 fixed link，俯仰角为勘误后的 +0.349 / +0.262）；MJCF **+15 / −8 行**（相机/雷达 site 朝向更正 + 新增 `lidar_range_site`）。
+  - **DR02 pro（M6）**：上游 11-25 "Enclose DR02 Pro hands with box colliders"——URDF 4+/4−、MJCF 2+/2−，**把左右手的 collision mesh 换成 box 碰撞体**；被替换的正是本库 M6 披露的"collision-mesh 混合 2 处"。
+  - 其余在库 M20 / M20_Piper / X30：零变动。
+- **池候选**：M20S 的 URDF/MJCF 已被改（物理对齐，须重侦察）；S10 零变动；**新增机型 `S10_Piper/`**（62 树内件，11-25）。
+
+**unitree_ros pin 提交失联查实**（三项独立事实一致）：`5994d4fa` 不在上游任何 ref 下（master 现为 `9f64f728`，2026-12-09）；服务器拒绝按 sha 取（`upload-pack: not our ref`）；该提交页 HTTP 404。上游 master 现有 220 个提交（根提交 2020-07-15），pin 不在其中——**上游在 10-11 之后替换过 master 历史**。内容锚复验：在库 Go2 8 件 + G1 58 件的 blob sha **全部存在于上游现 master 树**（`robots/go2_description`、`robots/g1_description`）；缺席 5 件均为 unitree_mujoco 源的 MJCF 侧文件（该仓 pin == head，仍可按 pin 活源复取）。**结论：提交锚已失，内容锚完好。**
+
+**裁定**：
+1. **M12**：R48 放行继续有效；源文件在上游现状逐字节相同，**R50 终查无需重做任何 M12 核验**；pin 仍为 `530e01a5`。
+2. **在库 Lite3 / DR02 pro**：**pin 机制免疫，零改动、不判缺陷**——本库口径是"锚定快照"，上游事后更新不追溯（M2/M5 漂移仅记档之先例）。本轮**记档不设强制动作**；是否在两模型页各加一行"上游已更新"备案，留用户定（建议见文末）；若要刷新到新 pin，属重新入库，须走协议②。
+3. **锚点可复取性规则（本轮新立）**：pin 提交在上游消失时，活源复验降级为**内容锚**——在库文件 blob sha 须存在于上游现 head 树；原始提交锚以在库 git 对象 + S1 manifest + evidence 快照为准。Go2/G1 的 unitree_ros 侧适用本规则。
+4. **池与后续**：云深处线后续协议② 一律按新 head 侦察（M20S 须重侦察；S10_Piper 入池）；T2 Revo2/YS 不受影响（booster_assets 未漂移）。
+
+**待办（工作台，顺序不可颠倒）**：①手迹落库先行——R47 + R48 + 本节 R49 与标注作专属 commit（R48 立规）；②收官 push（a 用户亲自 / b 工作台代推需回执）；③R50 终查。
+
+**结论：期中稽查通过——无缺陷、无越界、手迹完好；上游漂移三项事实入档，M12 待推送状态不变。**
