@@ -108,6 +108,17 @@ def check_mass_positive(results, links, joints):
 
 
 def check_mass_total(results, tag, total, official):
+    # 单侧上限口径（M15/N2 通用新增）：config 以 official.mass_bound="upper" 声明时，
+    # 唯一判据是 total <= limit，文案明确"上限口径，非 ± 容差双侧验收"（R58 约束①②）。
+    # 未声明 mass_bound 的模型完全走下方原有分支——已闭环模型行为与文案保持不变。
+    if official.get("mass_bound") == "upper":
+        limit = official["mass_kg"]
+        ok = total <= limit
+        add(results, f"{tag}:mass-total", "PASS" if ok else "WARN",
+            f"{total:.3f} kg ≤ 官方上限 {limit} kg（**单侧上限口径，非 ± 容差双侧验收**；"
+            f"低于上限 {limit - total:.2f} kg）" + ("" if ok else "——**超出上限**")
+            + f"；口径：{official['caliber']}")
+        return
     if official.get("mass_kg") is None:
         # 通用精化（M13/N2）：缺失原因可由 config 显式声明（如"复合体无官方专属口径"），
         # 未声明时沿用历史默认文案——已闭环模型的报告文案保持不变。

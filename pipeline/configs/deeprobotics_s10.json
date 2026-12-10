@@ -1,0 +1,118 @@
+{
+  "model": "deeprobotics_s10",
+  "format_source": "official",
+  "sources": [
+    {
+      "name": "deep_robotics_model",
+      "repo": "DeepRoboticsLab/deep_robotics_model",
+      "pin": "d87167d022441480821c5b952781b51ff7521b4c",
+      "subdir": "S10",
+      "license_path": "LICENSE.txt",
+      "note": "M15：云深处 山猫 S10 平台本体（第十六模型/云深处线第八件）——R58 协议②按**独立机型**入库（不套变体三条件），执行 R51 条款**双向互链**（S10_Piper 页须同步改指向）；license 同仓复指第八件零新定性（cdc6c065 与在库七件逐字节同物）；S10 平台 = 在库 S10_Piper 的平台段（M13 两段对账已证 19/19 关节+20/20 link 零差、17 网格同物）"
+    }
+  ],
+  "s2": {
+    "urdf": {
+      "source": "deep_robotics_model",
+      "rel": "S10/urdf/S10.urdf",
+      "package": "M20_Piper",
+      "package_root": "S10",
+      "ref_style": "relative",
+      "note": "lxml 权威 20 link / 19 joint = 12R + 4C + 3F 无 floating（R58 ElementTree 复现：12R=腿、4C=四轮、3F 传感器座）；17 引→17 唯一（无复用）全 ./meshes/ 前缀、scale 0；mass 17 段 min 0.588/max 8.023 零质量 0、总和 18.9874 kg；effort 14~50 N·m"
+    },
+    "mjcf": {
+      "source": "deep_robotics_model",
+      "model_rel": "S10/mjcf/S10.xml",
+      "scene_rel": "S10/mjcf/S10.xml"
+    },
+    "notes": {}
+  },
+  "s3": {
+    "official": {
+      "mass_kg": 21.0,
+      "note": "与在库 S10_Piper 的平台段对照（M13 已实证）：19/19 关节（类型/原点/轴向/限位）全同、20/20 link 质量与质心全同、17 件平台网格逐个同 blob——本件为复合体的平台原件",
+      "sanity_warning": null,
+      "evidence": "官网原文「整机重量21kg以内（含电池）」「极限速度 >6.8 m/s」（deeprobotics.cn/products/detail/2.html，原件 models/deeprobotics_s10_piper/evidence/official-s10-spec-page.html 146,256 B——R29 脱敏后字节，M13 落档，复指不重复取证）",
+      "caliber": "**单侧上限口径（R58 裁定 4(i)+约束①）**：唯一判据 = URDF 总质量 ≤ 21 kg；**不得写成 ±10% 双侧容差通过**；**约束③**：实测 18.99 kg 低于上限约 2.01 kg，差值原因只记录不作推断",
+      "mass_bound": "upper"
+    },
+    "sanity": {
+      "ratio_range": [
+        0.005,
+        0.5
+      ],
+      "axis_tolerance": 1e-06,
+      "mass_diff_warn": 0.02
+    },
+    "cross_alias": {},
+    "notes": {
+      "joint_range": "注：官网 S10 页无 DoF 逐部位分解（与 T2 类不同）——结构断言以 S2 解析器实测为准（20L/19J=12R+4C+3F）；关节级扭矩/限位官网未公布逐值——纯体检；effort 14~50 N·m 纯记录",
+      "upstream_png": "S10/ 无图片资产（S1 实测：41 件 = urdf 1 + xml 1 + STL 34 + usd 5）——S3 C1 模板 png 提示不适用"
+    }
+  },
+  "s4": {
+    "urdf": [
+      {
+        "src_rel": "S10/urdf/S10.urdf",
+        "dest": "urdf/S10.urdf"
+      }
+    ],
+    "urdf_meshes": {
+      "package": "M20_Piper",
+      "dest_root": "urdf",
+      "note": "relative（./meshes/ 前缀）：17 引→17 唯一、池 urdf/mjcf 各 17 全被引；**R58 裁定 5 预记=唯一源 19（2+17）、物理 36（2+17×2）、未收 0**；以 S4 实测为准"
+    },
+    "mjcf": [
+      {
+        "src_rel": "S10/mjcf/S10.xml",
+        "dest": "mjcf/S10.xml"
+      }
+    ],
+    "mjcf_assets": {
+      "src_rel": "S10/mjcf/meshes",
+      "dest": "mjcf/meshes",
+      "mode": "closure",
+      "note": "MJCF meshdir ./meshes/（两种格式各 17 件同名同 blob，R58 实测）；closure 零改动落位"
+    },
+    "images": [],
+    "recheck": {
+      "mjcf": "mjcf/S10.xml",
+      "urdf": "urdf/S10.urdf",
+      "urdf_mesh_dir": "urdf",
+      "note": "relative（./ 前缀）——meshes/ 与 urdf 同目录"
+    },
+    "excluded": [
+      {
+        "src": "deep_robotics_model/S10/usd/S10.usd",
+        "why": "usd 仓级件（R58 裁定 5：usd 5 件 excluded，先例同款）"
+      },
+      {
+        "src": "deep_robotics_model/S10/usd/configuration/S10_base.usd",
+        "why": "usd 仓级件（R58 裁定 5：usd 5 件 excluded）"
+      },
+      {
+        "src": "deep_robotics_model/S10/usd/configuration/S10_physics.usd",
+        "why": "usd 仓级件（R58 裁定 5：usd 5 件 excluded）"
+      },
+      {
+        "src": "deep_robotics_model/S10/usd/configuration/S10_robot.usd",
+        "why": "usd 仓级件（R58 裁定 5：usd 5 件 excluded）"
+      },
+      {
+        "src": "deep_robotics_model/S10/usd/configuration/S10_sensor.usd",
+        "why": "usd 仓级件（R58 裁定 5：usd 5 件 excluded）"
+      }
+    ],
+    "note": "S10/ 41 件 = urdf 1 + xml 1 + STL 34（两格式各 17）+ usd 5；usd 5 件 excluded；唯一源 19、物理 36、未收 0 预期（R58 确认，以实测为准）"
+  },
+  "s5": {
+    "viewport": "quadruped",
+    "note": "S10 轮足四足平台（21kg 级）——quadruped 机位；16 滑条（12R+4C）预期；零改码预期"
+  },
+  "s6": {
+    "warmup_steps": 100,
+    "bench_steps": 10000,
+    "repeats": 5,
+    "scenario": "固定 qpos0、纯重力、无控制器（轮足平台站立初始姿态，测引擎步进吞吐，不掺控制变量）；**R32/R41/R42 纪律：展幅异常先口径核对（连续 vs 重置）+对照实验，归因开放不作断言**；连续口径与十五模型序列同法"
+  }
+}

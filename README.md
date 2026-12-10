@@ -3,7 +3,7 @@
 > **这不是模型收集站。** 这是一条可复现的开源仿真模型**质检管道**：
 > license 核对 → 拉取 → 格式校验 → 物理体检 → 双格式入库 → 在线预览 → 基准 → 质检报告。
 > 模型库是管道的副产品，**每一步的检查报告本身就是产品**。
-> 已收录：宇树 Go2（M0 质检样板）· 宇树 G1（M1 · 人形）· 云深处 Lite3（M2 · 异厂首录）· 智元灵犀 X2（M3 · 国产开源许可证首例）· 加速进化 T1（M4 · 第四厂商）· 云深处山猫 M20（M5 · 轮足 · continuous 拓扑首覆盖）· 云深处 DR02 Pro（M6 · 人形 1.8 m · 官方 DoF 基准齐备）· 加速进化 K1（M7 · 0.95 m 最小型 · 首个官网产品页直证机型）· 加速进化 T2（M8 · 官网旗舰 · S3 三基准机型）· 云深处 M20_Piper（M9 · 移动操作复合体 · prismatic 拓扑收官）· 云深处 绝影 X30（M10 · 56 kg 最大质量四足 · scale 实战线）· **加速进化 T2 WujiHand（M11 · 变体矩阵首件入库 · 71R 本库最大关节模型）· 云深处 DR02 Standard（M12 · 双变体成对第二件 · 变体对账跨厂商迁移首例）· 云深处 S10 + Piper 复合体（M13 · 移动操作复合体第二例 · 同臂不同台 · 新机型首入）· 加速进化 T2 Revo2Hand（M14 · 变体矩阵第三件 · 三体对照首次齐全）**——官方双源 URDF/MJCF（BSD-3-Clause / MulanPSL-2.0）。
+> 已收录：宇树 Go2（M0 质检样板）· 宇树 G1（M1 · 人形）· 云深处 Lite3（M2 · 异厂首录）· 智元灵犀 X2（M3 · 国产开源许可证首例）· 加速进化 T1（M4 · 第四厂商）· 云深处山猫 M20（M5 · 轮足 · continuous 拓扑首覆盖）· 云深处 DR02 Pro（M6 · 人形 1.8 m · 官方 DoF 基准齐备）· 加速进化 K1（M7 · 0.95 m 最小型 · 首个官网产品页直证机型）· 加速进化 T2（M8 · 官网旗舰 · S3 三基准机型）· 云深处 M20_Piper（M9 · 移动操作复合体 · prismatic 拓扑收官）· 云深处 绝影 X30（M10 · 56 kg 最大质量四足 · scale 实战线）· **加速进化 T2 WujiHand（M11 · 变体矩阵首件入库 · 71R 本库最大关节模型）· 云深处 DR02 Standard（M12 · 双变体成对第二件 · 变体对账跨厂商迁移首例）· 云深处 S10 + Piper 复合体（M13 · 移动操作复合体第二例 · 同臂不同台 · 新机型首入）· 加速进化 T2 Revo2Hand（M14 · 变体矩阵第三件 · 三体对照首次齐全）· 云深处 山猫 S10 平台（M15 · 平台件 · 官方单侧上限基准首例）**——官方双源 URDF/MJCF（BSD-3-Clause / MulanPSL-2.0）。
 
 ## 为什么是"质检管道"而不是"模型库"
 
@@ -27,7 +27,8 @@
   [T2 WujiHand · 变体对账新形态（基座 31R 与主版 29/31 限位逐位同，ankle_pitch ×2 上游两文件分歧如实披露）/ logo 重名家族遗传 / 71R 序列末位超线性观察](models/booster_t2_wujihand/README.md#2--变体对账新形态r44-预警首例基座与主版-2931-限位逐位同ankle_pitch-2-分歧) ·
   [DR02 Standard · 网格同名不同物（22 mesh 与 pro 同名但 blob 全异 0 同物，尺寸方向不一非单侧轻量化——变体网格不可互换）/ 名级全集子集+物理重做对账第二例（waist_z origin 11.4cm 真差异）](models/deeprobotics_dr02_std/README.md#1--网格同名不同物r47-附加条款核心与主版-pro-的网格零同物) ·
   [S10_Piper · 两段对账（平台段对 S10 平台 19/19+20/20 零差、臂段对 M20_Piper 8/8+9/9+网格 10/10 同物——同臂不同台实证）/ 复合体无官方基准（21kg 为上限口径非标称）/ `meshes/piper/` 子目录新引用形态](models/deeprobotics_s10_piper/README.md#2--两段对账r51-裁定-3-必做项本件交付) ·
-  [T2 Revo2Hand · 三体对照（躯干池共享：对在库主版 35 同 blob、库内对库内 33；两手部变体间上游 37/37——均注明范围；手部各异 22 vs 40 指节、腕部轻量化共享 0.156254）/ 变体对账带限定（限位 32/34，ankle_pitch ×2 分歧）/ wrist_roll 两格式差=base_link 0.238 融合精确闭合 / 池内 12 件未引+上游左右命名不一致](models/booster_t2_revo2hand/README.md#2--变体对账三段r55-裁定-4含预警限定)。
+  [T2 Revo2Hand · 三体对照（躯干池共享：对在库主版 35 同 blob、库内对库内 33；两手部变体间上游 37/37——均注明范围；手部各异 22 vs 40 指节、腕部轻量化共享 0.156254）/ 变体对账带限定（限位 32/34，ankle_pitch ×2 分歧）/ wrist_roll 两格式差=base_link 0.238 融合精确闭合 / 池内 12 件未引+上游左右命名不一致](models/booster_t2_revo2hand/README.md#2--变体对账三段r55-裁定-4含预警限定) ·
+  [S10 平台 · 官方基准单侧上限口径首例（URDF 18.9874 kg ≤ 21 kg，「不得写成 ±10% 双侧容差通过」）/ 平台 ↔ 复合体对子（19/19 关节+20/20 link+17 网格与 S10_Piper 全同）/ S6 六轮明细与渲染循环对照（+2.8%），展幅跨线归因开放](models/deeprobotics_s10/README.md#1--官方基准采用单侧上限口径本库首例r58-裁定-4i-三约束执行)。
 - 如果体检全绿：价值落在"管道可复现 + 双格式对账 + 基准数字"——同样的成立。
 
 ## 管道
@@ -223,6 +224,18 @@ S0 license核对(门) → S1 拉取 → S2 格式校验 → S3 物理体检(门:
 | S5 3D 预览 | **53 滑条（53R）**、包围盒 y [0.000, 1.413]（与主版/Wuji 逐位同值）；断网 78 资源 0 外网；**S5 零改码**；**十四模型基线逐位回归 14/14** | [pipeline/s5_preview/](pipeline/s5_preview/) |
 | S6 基准 | **MuJoCo 9,710 steps/s（103.0 µs/step）——十五点序列第 14**（ngeom 124/collision mesh 38 处；归因开放不作断言）；展幅 11.8% 稳过；加载 311.5 ms | [S6-benchmark.md](models/booster_t2_revo2hand/reports/S6-benchmark.md) |
 
+### M15 · 云深处 山猫 S10 平台（平台件 · 官方单侧上限基准首例 · 2026-12-10）
+
+| 步骤 | 结果 | 报告 |
+|---|---|---|
+| S0 license 门 | **同仓复指第八件零新定性（R58 确认）**——`LICENSE.txt` blob `cdc6c065` 与在库七件逐字节同物；按**独立机型**入库（不套变体三条件）+ **双向互链**（S10_Piper 页"尚未入库"已改为指向本件） | [SOURCE.md](models/deeprobotics_s10/SOURCE.md) |
+| S1 拉取 | 46 文件 / 60.5 MB 锚点锁定**新 head `d87167d0`**（`S10/` 零变动），**blob-parity 41 件失配 0**；usd 5 件排除 | SOURCE.md / S1-fetch.md |
+| S2 格式校验 | **10 PASS / 0 WARN / 0 FAIL 全绿**：URDF **20 link/19 joint=12R+4C+3F**、17 引→17 唯一（无复用）；MJCF nbody=18/njnt=17/nq=23/**nu=16**（16 actuators 全驱动） | [S2-validation.md](models/deeprobotics_s10/reports/S2-validation.md) |
+| S3 物理体检 | **11 PASS / 2 WARN / 0 FAIL / 1 SKIP**：**18.9874 kg ≤ 官方上限 21 kg（单侧口径，低 2.01 kg）**；**与 S10_Piper 平台段对账 19/19 关节+20/20 link+17 网格全同**；逐 body 质量 17/17、COM 差 0.00e+00 | [S3-physics.md](models/deeprobotics_s10/reports/S3-physics.md) |
+| S4 双格式入库 | **36 物理文件 / 35.2 MB 三锚全过**；41=36+5（usd 排除）**未覆盖 0**；两侧 17 网格同哈希 | [S4-package.md](models/deeprobotics_s10/reports/S4-package.md) |
+| S5 3D 预览 | **16 滑条（12R+4C）**、包围盒 y [0.000, 0.524]（轮足零位）；断网 25 资源 0 外网；**S5 零改码**；**十五模型基线逐位回归 15/15** | [pipeline/s5_preview/](pipeline/s5_preview/) |
+| S6 基准 | **44,795 steps/s（22.3 µs/step）——干净轮中位，十六点序列第 9**；**六轮明细+渲染循环对照（+2.8%）+展幅跨线归因开放**；报告落盘第 6 轮 44,866/20.3%（同口径）；加载 87.9 ms | [S6-benchmark.md](models/deeprobotics_s10/reports/S6-benchmark.md) |
+
 ## 快速开始
 
 **在线预览（零依赖，断网可用）**
@@ -244,6 +257,7 @@ python -m http.server 8130
 # 或            http://127.0.0.1:8130/pipeline/s5_preview/index.html?model=deeprobotics_dr02_std  # DR02 Standard（云深处平替变体，21 滑条）
 # 或            http://127.0.0.1:8130/pipeline/s5_preview/index.html?model=deeprobotics_s10_piper  # S10+Piper（云深处轮足复合体，24 滑条=18R+4C+2P）
 # 或            http://127.0.0.1:8130/pipeline/s5_preview/index.html?model=booster_t2_revo2hand  # T2 Revo2Hand（加速进化灵巧手变体，53 滑条=31 体+22 指节）
+# 或            http://127.0.0.1:8130/pipeline/s5_preview/index.html?model=deeprobotics_s10         # S10 平台（云深处轮足平台 21kg 级，16 滑条=12R+4C）
 ```
 
 **MuJoCo 查看 / 加载**

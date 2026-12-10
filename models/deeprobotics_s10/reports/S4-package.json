@@ -1,0 +1,327 @@
+{
+  "rows": [
+    {
+      "dest": "mjcf/S10.xml",
+      "src": "deep_robotics_model/S10/mjcf/S10.xml",
+      "kind": "mjcf",
+      "sha256": "863d5b24e3b49c6f88b8fcfa4508f0f4d755c026506bdc40b945b077d154b6c0",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/base_link.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/base_link.STL",
+      "kind": "asset",
+      "sha256": "394585c0badd48741c72fc57874d0485e123c7ecc76cf9cebe8a0685c0eaf9af",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/fl_hipx.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/fl_hipx.STL",
+      "kind": "asset",
+      "sha256": "72d06cc250037d44013640698a7a54874e4884dd2f5c057323ce55a85fdb78a4",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/fl_hipy.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/fl_hipy.STL",
+      "kind": "asset",
+      "sha256": "03f98411f2d7ce43b270912f44466421bbeaf30173663c15bdd219b674a4855c",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/fl_knee.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/fl_knee.STL",
+      "kind": "asset",
+      "sha256": "47d0405e3eb4791d7caf342f03bc957cc1051ee7d249631f81c9ecb09bf7a0db",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/fl_wheel.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/fl_wheel.STL",
+      "kind": "asset",
+      "sha256": "ebef6a0bd850f0b7883d46f24233c7e0dacd403caf5f1b8dc18d742d0bfaf2f9",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/fr_hipx.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/fr_hipx.STL",
+      "kind": "asset",
+      "sha256": "ad314bb25f6d33e15b963b5c7dc6a84052dba48e865f634d09dc061051338f73",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/fr_hipy.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/fr_hipy.STL",
+      "kind": "asset",
+      "sha256": "aa844e64649fe0e0d84303f804dfa6a81c755e27c243379b36e2cf78d887815c",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/fr_knee.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/fr_knee.STL",
+      "kind": "asset",
+      "sha256": "eeb40a8b020990d696d2a3a382e7895cffd23bc862ae23c3ef558f4f00444bc1",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/fr_wheel.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/fr_wheel.STL",
+      "kind": "asset",
+      "sha256": "3ba672f805fb63cfbda409959325d5a17e16985622d5c4dc97cafb64bf3a2784",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/hl_hipx.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/hl_hipx.STL",
+      "kind": "asset",
+      "sha256": "e4e0b5e2dbaaab069a9b3b12e18ad56aa2f03ecb1c9167d9360d16e86fa1f52f",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/hl_hipy.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/hl_hipy.STL",
+      "kind": "asset",
+      "sha256": "d6649a94ca73d931ede00ecf3f741f1f7685e794e811152af1ab5744053b0ae5",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/hl_knee.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/hl_knee.STL",
+      "kind": "asset",
+      "sha256": "0d393cc959dac947c9e7147aa9150f49a614991f7ba66b7aca679662f29b74fd",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/hl_wheel.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/hl_wheel.STL",
+      "kind": "asset",
+      "sha256": "e57e1e80dd230a2da4f49e439e59c06adf9f23f37e20130e7ec5eb150ba27adc",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/hr_hipx.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/hr_hipx.STL",
+      "kind": "asset",
+      "sha256": "0258c98230264d511011dc97e625b625493797f05f6ae4b8e48f7f5aa0d78a12",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/hr_hipy.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/hr_hipy.STL",
+      "kind": "asset",
+      "sha256": "312c0795118f105279e509baa36e4025d34e263ea2cfd22100e0f5141e63eb50",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/hr_knee.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/hr_knee.STL",
+      "kind": "asset",
+      "sha256": "a27c78d383457f6cda39eca3b19949a89504bc85a42a1bc750faa150ba03f634",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/hr_wheel.STL",
+      "src": "deep_robotics_model/S10/mjcf/meshes/hr_wheel.STL",
+      "kind": "asset",
+      "sha256": "9e74e87e07e1c4717f8185d5669fbaacba0a0079c299d45a9a5d5494e0b3b212",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/S10.urdf",
+      "src": "deep_robotics_model/S10/urdf/S10.urdf",
+      "kind": "urdf",
+      "sha256": "76b78a5192a488a356e3f86564b2fa90bd05cdf23322b9595759353f70772e0b",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/base_link.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/base_link.STL",
+      "kind": "mesh",
+      "sha256": "394585c0badd48741c72fc57874d0485e123c7ecc76cf9cebe8a0685c0eaf9af",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/fl_hipx.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/fl_hipx.STL",
+      "kind": "mesh",
+      "sha256": "72d06cc250037d44013640698a7a54874e4884dd2f5c057323ce55a85fdb78a4",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/fl_hipy.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/fl_hipy.STL",
+      "kind": "mesh",
+      "sha256": "03f98411f2d7ce43b270912f44466421bbeaf30173663c15bdd219b674a4855c",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/fl_knee.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/fl_knee.STL",
+      "kind": "mesh",
+      "sha256": "47d0405e3eb4791d7caf342f03bc957cc1051ee7d249631f81c9ecb09bf7a0db",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/fl_wheel.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/fl_wheel.STL",
+      "kind": "mesh",
+      "sha256": "ebef6a0bd850f0b7883d46f24233c7e0dacd403caf5f1b8dc18d742d0bfaf2f9",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/fr_hipx.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/fr_hipx.STL",
+      "kind": "mesh",
+      "sha256": "ad314bb25f6d33e15b963b5c7dc6a84052dba48e865f634d09dc061051338f73",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/fr_hipy.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/fr_hipy.STL",
+      "kind": "mesh",
+      "sha256": "aa844e64649fe0e0d84303f804dfa6a81c755e27c243379b36e2cf78d887815c",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/fr_knee.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/fr_knee.STL",
+      "kind": "mesh",
+      "sha256": "eeb40a8b020990d696d2a3a382e7895cffd23bc862ae23c3ef558f4f00444bc1",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/fr_wheel.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/fr_wheel.STL",
+      "kind": "mesh",
+      "sha256": "3ba672f805fb63cfbda409959325d5a17e16985622d5c4dc97cafb64bf3a2784",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/hl_hipx.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/hl_hipx.STL",
+      "kind": "mesh",
+      "sha256": "e4e0b5e2dbaaab069a9b3b12e18ad56aa2f03ecb1c9167d9360d16e86fa1f52f",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/hl_hipy.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/hl_hipy.STL",
+      "kind": "mesh",
+      "sha256": "d6649a94ca73d931ede00ecf3f741f1f7685e794e811152af1ab5744053b0ae5",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/hl_knee.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/hl_knee.STL",
+      "kind": "mesh",
+      "sha256": "0d393cc959dac947c9e7147aa9150f49a614991f7ba66b7aca679662f29b74fd",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/hl_wheel.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/hl_wheel.STL",
+      "kind": "mesh",
+      "sha256": "e57e1e80dd230a2da4f49e439e59c06adf9f23f37e20130e7ec5eb150ba27adc",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/hr_hipx.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/hr_hipx.STL",
+      "kind": "mesh",
+      "sha256": "0258c98230264d511011dc97e625b625493797f05f6ae4b8e48f7f5aa0d78a12",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/hr_hipy.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/hr_hipy.STL",
+      "kind": "mesh",
+      "sha256": "312c0795118f105279e509baa36e4025d34e263ea2cfd22100e0f5141e63eb50",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/hr_knee.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/hr_knee.STL",
+      "kind": "mesh",
+      "sha256": "a27c78d383457f6cda39eca3b19949a89504bc85a42a1bc750faa150ba03f634",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/hr_wheel.STL",
+      "src": "deep_robotics_model/S10/urdf/meshes/hr_wheel.STL",
+      "kind": "mesh",
+      "sha256": "9e74e87e07e1c4717f8185d5669fbaacba0a0079c299d45a9a5d5494e0b3b212",
+      "traceable": true,
+      "blob_parity": true
+    }
+  ],
+  "checks": [
+    {
+      "check": "s4:traceability",
+      "status": "PASS",
+      "detail": "36 个 raw 源入库件三锚全过（SHA256 命中 manifest 同路径行 + hash-object 命中上游 ls-tree@pin blob id）"
+    },
+    {
+      "check": "s4:mesh-split-decision",
+      "status": "PASS",
+      "detail": "URDF 侧 17 处引用 → 17 个物理网格 vs MJCF 侧 17 个，两侧同哈希（同源同内容，STL 同格式）——分目录落位以保持各自引用协议结构（不改官方一字节，保持官方 meshdir/相对引用结构，记录在案）"
+    },
+    {
+      "check": "s4:dae-dir-parity",
+      "status": "SKIP",
+      "detail": "本模型 urdf 无 dae/ 与 meshes/ 双目录结构（G1 为 meshes/ 单池），R3-D3 判定不适用"
+    },
+    {
+      "check": "s4:coverage",
+      "status": "PASS",
+      "detail": "raw 全量 46（除 .git/manifest）= 根级及中间层 5 + 目标子目录 41；子目录 41 全覆盖 = 入库唯一源 36 + 排除 5（其中 meshes/ 冗余 0）（未覆盖：无）——算式按源件口径平账（F1 教训）"
+    },
+    {
+      "check": "s4:recheck-mjcf",
+      "status": "PASS",
+      "detail": "入库后 mjcf/S10.xml 编译通过：nbody=18 ngeom=45 nmesh=17（官方相对引用结构保持）"
+    },
+    {
+      "check": "s4:recheck-urdf",
+      "status": "PASS",
+      "detail": "入库后 URDF yourdfpy 解析通过：20 links（relative（./ 前缀）——meshes/ 与 urdf 同目录）"
+    }
+  ],
+  "total_bytes": 35183345,
+  "physical_files": 36,
+  "non_raw": []
+}
