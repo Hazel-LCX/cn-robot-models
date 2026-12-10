@@ -28,7 +28,7 @@
   [DR02 Standard · 网格同名不同物（22 mesh 与 pro 同名但 blob 全异 0 同物，尺寸方向不一非单侧轻量化——变体网格不可互换）/ 名级全集子集+物理重做对账第二例（waist_z origin 11.4cm 真差异）](models/deeprobotics_dr02_std/README.md#1--网格同名不同物r47-附加条款核心与主版-pro-的网格零同物) ·
   [S10_Piper · 两段对账（平台段对 S10 平台 19/19+20/20 零差、臂段对 M20_Piper 8/8+9/9+网格 10/10 同物——同臂不同台实证）/ 复合体无官方基准（21kg 为上限口径非标称）/ `meshes/piper/` 子目录新引用形态](models/deeprobotics_s10_piper/README.md#2--两段对账r51-裁定-3-必做项本件交付) ·
   [T2 Revo2Hand · 三体对照（躯干池共享：对在库主版 35 同 blob、库内对库内 33；两手部变体间上游 37/37——均注明范围；手部各异 22 vs 40 指节、腕部轻量化共享 0.156254）/ 变体对账带限定（限位 32/34，ankle_pitch ×2 分歧）/ wrist_roll 两格式差=base_link 0.238 融合精确闭合 / 池内 12 件未引+上游左右命名不一致](models/booster_t2_revo2hand/README.md#2--变体对账三段r55-裁定-4含预警限定) ·
-  [S10 平台 · 官方基准单侧上限口径首例（URDF 18.9874 kg ≤ 21 kg，「不得写成 ±10% 双侧容差通过」）/ 平台 ↔ 复合体对子（19/19 关节+20/20 link+17 网格与 S10_Piper 全同）/ S6 六轮明细与渲染循环对照（+2.8%），展幅跨线归因开放](models/deeprobotics_s10/README.md#1--官方基准采用单侧上限口径本库首例r58-裁定-4i-三约束执行)。
+  [S10 平台 · 官方基准单侧上限口径首例（URDF 18.9874 kg ≤ 21 kg，「不得写成 ±10% 双侧容差通过」）/ 平台 ↔ 复合体对子（19/19 关节+20/20 link+17 网格与 S10_Piper 全同）/ S6 六轮明细与渲染循环对照（+2.8%），展幅来自连续口径接触点累积（R59 实测定案）](models/deeprobotics_s10/README.md#1--官方基准采用单侧上限口径本库首例r58-裁定-4i-三约束执行)。
 - 如果体检全绿：价值落在"管道可复现 + 双格式对账 + 基准数字"——同样的成立。
 
 ## 管道
@@ -234,7 +234,7 @@ S0 license核对(门) → S1 拉取 → S2 格式校验 → S3 物理体检(门:
 | S3 物理体检 | **11 PASS / 2 WARN / 0 FAIL / 1 SKIP**：**18.9874 kg ≤ 官方上限 21 kg（单侧口径，低 2.01 kg）**；**与 S10_Piper 平台段对账 19/19 关节+20/20 link+17 网格全同**；逐 body 质量 17/17、COM 差 0.00e+00 | [S3-physics.md](models/deeprobotics_s10/reports/S3-physics.md) |
 | S4 双格式入库 | **36 物理文件 / 35.2 MB 三锚全过**；41=36+5（usd 排除）**未覆盖 0**；两侧 17 网格同哈希 | [S4-package.md](models/deeprobotics_s10/reports/S4-package.md) |
 | S5 3D 预览 | **16 滑条（12R+4C）**、包围盒 y [0.000, 0.524]（轮足零位）；断网 25 资源 0 外网；**S5 零改码**；**十五模型基线逐位回归 15/15** | [pipeline/s5_preview/](pipeline/s5_preview/) |
-| S6 基准 | **44,795 steps/s（22.3 µs/step）——干净轮中位，十六点序列第 9**；**六轮明细+渲染循环对照（+2.8%）+展幅跨线归因开放**；报告落盘第 6 轮 44,866/20.3%（同口径）；加载 87.9 ms | [S6-benchmark.md](models/deeprobotics_s10/reports/S6-benchmark.md) |
+| S6 基准 | **44,877 steps/s（22.3 µs/step）——落盘轮（展幅 18.8%，<20%），十六点序列第 9**；**六轮明细+渲染循环对照（+2.8%）+展幅=连续口径接触点累积（R59 实测定案）**；加载 86.2 ms | [S6-benchmark.md](models/deeprobotics_s10/reports/S6-benchmark.md) |
 
 ## 快速开始
 
