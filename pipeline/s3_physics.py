@@ -109,8 +109,11 @@ def check_mass_positive(results, links, joints):
 
 def check_mass_total(results, tag, total, official):
     if official.get("mass_kg") is None:
+        # 通用精化（M13/N2）：缺失原因可由 config 显式声明（如"复合体无官方专属口径"），
+        # 未声明时沿用历史默认文案——已闭环模型的报告文案保持不变。
+        reason = official.get("mass_missing_reason") or "官网无该机型页（config s3.official.note）"
         add(results, f"{tag}:mass-total", "WARN",
-            f"官方整机质量基准未取证（官网无该机型页，config s3.official.note）——总量对比跳过，"
+            f"官方整机质量基准未取证（{reason}）——总量对比跳过，"
             f"实测总量 {total:.3f} kg 仅作记录非判据（官方基准缺失不得虚构，R17 检查点同源）")
         return
     dev = total / official["mass_kg"] - 1

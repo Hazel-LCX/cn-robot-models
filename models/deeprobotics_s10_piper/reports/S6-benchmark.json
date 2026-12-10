@@ -1,0 +1,36 @@
+{
+  "model": "deeprobotics_s10_piper",
+  "date": "2026-12-10 14:18",
+  "scenario": "固定 qpos0、纯重力、无控制器（复合体站立初始姿态，测引擎步进吞吐，不掺控制变量）；**R32/R41/R42 纪律：展幅异常先口径核对（连续 vs 重置）+对照实验，归因开放不作断言**；连续口径与十三模型序列同法",
+  "results": [
+    {
+      "check": "mjcf:load-time",
+      "value": 131.11,
+      "detail": "131.11 ms（5 次中位数；min 128.20 / max 225.71）"
+    },
+    {
+      "check": "mjcf:step-rate",
+      "value": 73825,
+      "detail": "73,825 steps/s（10,000 步 × 5 次、预热 100 丢弃；µs/step 中位 13.5；场景：固定 qpos0、纯重力、无控制器（复合体站立初始姿态，测引擎步进吞吐，不掺控制变量）；**R32/R41/R42 纪律：展幅异常先口径核对（连续 vs 重置）+对照实验，归因开放不作断言**；连续口径与十三模型序列同法）"
+    },
+    {
+      "check": "mjcf:stability",
+      "value": "PASS",
+      "detail": "steps/s 展幅 10,815（14.6%，验收 <20%）"
+    },
+    {
+      "check": "urdf:parse-time",
+      "value": 4.24,
+      "detail": "4.24 ms（5 次中位数）——URDF 无物理引擎，只测加载，如实标注"
+    }
+  ],
+  "machine": {
+    "platform": "Windows 11",
+    "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+    "python": "3.14.6",
+    "mujoco": "3.15.0",
+    "yourdfpy": "0.0.60",
+    "note": "数字仅在本机同口径内可比；跨机对比无意义"
+  },
+  "headline": "MuJoCo 步进 73,825 steps/s（13.5 µs/step），加载 131.1 ms；URDF 解析 4.2 ms"
+}

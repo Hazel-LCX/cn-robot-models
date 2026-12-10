@@ -6,7 +6,9 @@
 > 同仓第四机型、**复合体谱系首例**（M20 轮足底盘 + Piper 臂 = 移动操作 loco-manipulation 平台）；
 > **prismatic↔slide 映射定案=管道六关节类型收官**（revolute/continuous/fixed/prismatic/free/floating 全覆盖）；
 > **上游数据缺陷 FAIL（本库第三个 FAIL 级发现）**：URDF 限位含全角句号 `0。611`，yourdfpy 加载即失败——
-> 详见披露 1（引用此模型前必读）。
+> 详见披露 1（引用此模型前必读）；
+> **同臂复合体第二例已入库（M13）**：[deeprobotics_s10_piper](../deeprobotics_s10_piper/README.md)（S10 平台 + **同一套 Piper 臂**——
+> 臂段 joint1–8 参数 8/8、臂 link 质量 9/9、臂网格按内容 9/9 同物，对账见其披露 2）。
 
 ## Provenance（来源与授权）
 

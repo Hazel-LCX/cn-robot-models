@@ -1,0 +1,122 @@
+{
+  "model": "deeprobotics_s10_piper",
+  "format_source": "official",
+  "sources": [
+    {
+      "name": "deep_robotics_model",
+      "repo": "DeepRoboticsLab/deep_robotics_model",
+      "pin": "d87167d022441480821c5b952781b51ff7521b4c",
+      "subdir": "S10_Piper",
+      "license_path": "LICENSE.txt",
+      "note": "M13：云深处 山猫 S10 + Piper 臂复合体（第十四模型/云深处线第二个移动操作复合体/新机型 11-25 新增）——R51 协议②四条款：(a) 复合体先入批准（平台 S10 本体留池，模型页须写明并互链 M20_Piper 同臂复合体）；(i) 复合体 official=None，平台 21kg 仅量级参照不验收；S3 必做两段对账（平台段 vs S10@新 head、臂段 vs 在库 M20_Piper）；license 同仓复指第七件零新定性（cdc6c065 与在库六件逐字节同物）；subdir 直指 S10_Piper（自包含：urdf/xml 同级 meshes，池 54 = 两侧各 27 且同 blob，R51 实测 27/27）"
+    }
+  ],
+  "s2": {
+    "urdf": {
+      "source": "deep_robotics_model",
+      "rel": "S10_Piper/urdf/S10_Piper.urdf",
+      "package": "M20_Piper",
+      "package_root": "S10_Piper",
+      "ref_style": "relative",
+      "note": "lxml 权威 30 link / 29 joint = 18R + 4C + 2P + 5F 无 floating（R51 ElementTree 独立复现：18R=腿 12+臂 joint1–6、4C=四轮、2P=joint7/8）；37 引→27 唯一（10 复用）全 ./meshes/ 前缀、scale 0；mass 27 段 min 0.007/max 8.023 零质量 0、总和 23.6574 kg（R51 实测）；effort 10~100 N·m；**全角字符扫描为空（不会重现 M9 0。611 FAIL）**"
+    },
+    "mjcf": {
+      "source": "deep_robotics_model",
+      "model_rel": "S10_Piper/mjcf/S10_Piper.xml",
+      "scene_rel": "S10_Piper/mjcf/S10_Piper.xml"
+    },
+    "notes": {}
+  },
+  "s3": {
+    "official": {
+      "mass_kg": null,
+      "note": "**R51 裁定 3① 两段对账（S3 必做）**：平台段=对上游 S10 平台 @ 新 head（基准值 20L/19J=12R+4C+3F、18.9874 kg、同名关节 19/19 type/origin/axis/limit 同、同名 link 质量全同、平台网格 17 件同 blob）；臂段=对在库 M20_Piper（joint1–8 参数 8/8、臂 link 质量 9/9、臂网格 10/10 同 blob；总质量对比 M20_Piper 39.1614 vs 本件 23.6574 kg）",
+      "sanity_warning": null,
+      "evidence": "**复合体无官方专属口径（R51 裁定 4 (i)）**：官网 S10 详情页（deeprobotics.cn/products/detail/2.html，原件 evidence/official-s10-spec-page.html 146,256 B=R29 范式脱敏后字节，原 146,257 B−1 B 令牌）写「整机重量21kg以内（含电池）」——**平台上限口径，且两页 Piper 零提及（R51 实证）**；仅作量级参照，不作验收断言",
+      "caliber": "official=None 不虚构（M20_Piper 先例）；披露三点必写（R51 裁定 4）：① 21kg 是**上限口径非标称值**；② 平台 URDF 实测 18.9874 kg；③ 复合体 URDF 23.6574 kg，差值 4.67 kg 为臂段。**预记（R51）：S10 平台日后入库时该官方数是单侧上限（≤21kg），不可按 ± 容差做双侧验收**",
+      "mass_missing_reason": "复合体无官方专属口径：平台 S10 页有「整机重量 21kg 以内（含电池）」上限口径，非本复合体基准（R51 裁定 4(i)）"
+    },
+    "sanity": {
+      "ratio_range": [
+        0.005,
+        0.5
+      ],
+      "axis_tolerance": 1e-06,
+      "mass_diff_warn": 0.02
+    },
+    "cross_alias": {},
+    "notes": {
+      "joint_range": "注：复合体无官方 DoF 逐值口径；结构断言以 S2 解析器实测为准（30L/29J=18R+4C+2P+5F）；关节级扭矩/限位官网 S10 页未见逐值——纯体检；effort 10~100 N·m 纯记录",
+      "upstream_png": "M20_Piper/ 无图片资产（S1 实测）——S3 C1 模板 png 提示不适用"
+    }
+  },
+  "s4": {
+    "urdf": [
+      {
+        "src_rel": "S10_Piper/urdf/S10_Piper.urdf",
+        "dest": "urdf/S10_Piper.urdf"
+      }
+    ],
+    "urdf_meshes": {
+      "package": "M20_Piper",
+      "dest_root": "urdf",
+      "note": "relative（./meshes/ 前缀）：urdf 与 meshes/ 同级；**R51 裁定 5 更正后的预记=唯一源 29（2 格式件+27 网格）、物理 56（2+27×2 两侧分目录）、未收 0**（送审原文 56/110 自相矛盾已更正；以 S4 实测为准）"
+    },
+    "mjcf": [
+      {
+        "src_rel": "S10_Piper/mjcf/S10_Piper.xml",
+        "dest": "mjcf/S10_Piper.xml"
+      }
+    ],
+    "mjcf_assets": {
+      "src_rel": "S10_Piper/mjcf/meshes",
+      "dest": "mjcf/meshes",
+      "mode": "closure",
+      "note": "MJCF meshdir meshes/；两侧网格同 blob（27/27）→双侧同哈希预期"
+    },
+    "images": [],
+    "recheck": {
+      "mjcf": "mjcf/S10_Piper.xml",
+      "urdf": "urdf/S10_Piper.urdf",
+      "urdf_mesh_dir": "urdf",
+      "note": "relative（./ 前缀）——meshes/ 与 urdf 同目录"
+    },
+    "excluded": [
+      {
+        "src": "deep_robotics_model/S10_Piper/usd/S10_Piper.usd",
+        "why": "usd 仓级件（R51 裁定 5：usd 6 件 excluded，Lite3/M20/S10 先例同款）"
+      },
+      {
+        "src": "deep_robotics_model/S10_Piper/usd/configuration/S10_Piper_base.usd",
+        "why": "usd 仓级件（R51 裁定 5：usd 6 件 excluded，Lite3/M20/S10 先例同款）"
+      },
+      {
+        "src": "deep_robotics_model/S10_Piper/usd/configuration/S10_Piper_dynamics.usda",
+        "why": "usd 仓级件（R51 裁定 5：usd 6 件 excluded，Lite3/M20/S10 先例同款）"
+      },
+      {
+        "src": "deep_robotics_model/S10_Piper/usd/configuration/S10_Piper_physics.usd",
+        "why": "usd 仓级件（R51 裁定 5：usd 6 件 excluded，Lite3/M20/S10 先例同款）"
+      },
+      {
+        "src": "deep_robotics_model/S10_Piper/usd/configuration/S10_Piper_robot.usd",
+        "why": "usd 仓级件（R51 裁定 5：usd 6 件 excluded，Lite3/M20/S10 先例同款）"
+      },
+      {
+        "src": "deep_robotics_model/S10_Piper/usd/configuration/S10_Piper_sensor.usd",
+        "why": "usd 仓级件（R51 裁定 5：usd 6 件 excluded，Lite3/M20/S10 先例同款）"
+      }
+    ],
+    "note": "S10_Piper/ 62 件 = urdf 1 + xml 1 + STL 54（两侧各 27）+ usd 6；usd 6 件 excluded；唯一源 29、物理 56、未收 0 预期（M12 两侧分目录先例；以 S4 实测为准）"
+  },
+  "s5": {
+    "viewport": "quadruped",
+    "note": "S10 轮足平台+Piper 臂复合体——quadruped 机位（4 轮触地、臂前伸）；24 滑条（18R+4C+2P）预期；R51 预记拓扑全已覆盖=零改码预期"
+  },
+  "s6": {
+    "warmup_steps": 100,
+    "bench_steps": 10000,
+    "repeats": 5,
+    "scenario": "固定 qpos0、纯重力、无控制器（复合体站立初始姿态，测引擎步进吞吐，不掺控制变量）；**R32/R41/R42 纪律：展幅异常先口径核对（连续 vs 重置）+对照实验，归因开放不作断言**；连续口径与十三模型序列同法"
+  }
+}
