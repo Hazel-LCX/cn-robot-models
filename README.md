@@ -29,7 +29,7 @@
   [S10_Piper · 两段对账（平台段对 S10 平台 19/19+20/20 零差、臂段对 M20_Piper 8/8+9/9+网格 10/10 同物——同臂不同台实证）/ 复合体无官方基准（21kg 为上限口径非标称）/ `meshes/piper/` 子目录新引用形态](models/deeprobotics_s10_piper/README.md#2--两段对账r51-裁定-3-必做项本件交付) ·
   [T2 Revo2Hand · 三体对照（躯干池共享：对在库主版 35 同 blob、库内对库内 33；两手部变体间上游 37/37——均注明范围；手部各异 22 vs 40 指节、腕部轻量化共享 0.156254）/ 变体对账带限定（限位 32/34，ankle_pitch ×2 分歧）/ wrist_roll 两格式差=base_link 0.238 融合精确闭合 / 池内 12 件未引+上游左右命名不一致](models/booster_t2_revo2hand/README.md#2--变体对账三段r55-裁定-4含预警限定) ·
   [S10 平台 · 官方基准单侧上限口径首例（URDF 18.9874 kg ≤ 21 kg，「不得写成 ±10% 双侧容差通过」）/ 平台 ↔ 复合体对子（19/19 关节+20/20 link+17 网格与 S10_Piper 全同）/ S6 六轮明细与渲染循环对照（+2.8%），展幅来自连续口径接触点累积（R59 实测定案）](models/deeprobotics_s10/README.md#1--官方基准采用单侧上限口径本库首例r58-裁定-4i-三约束执行) ·
-  [JZ 夹爪变体 · 两格式手部耦合不可互换（URDF 每手 5 mimic=1 DoF/手、有效 33 维 vs MJCF 43 执行器全独立——G1 同族）/ 左右 `joint5` velocity=0 上游缺陷零修复 / 单侧官方口径仅量级参照 + 四体对照表（32/44/54/72 body，编译口径几何体 55/85/124/157）](models/booster_t2_jzgripper/README.md#4--两格式手部耦合不可互换跨格式动作空间差异g1-同族)。
+  [JZ 夹爪变体 · 两格式手部耦合声明不同（URDF 10 个 mimic：执行 mimic 的工具链每手 1 DoF/33 维；不执行时两侧同为 43——本库预览按 43 独立滑条）/ 左右 `joint5` velocity=0（上游声明，原因未查明只记录）/ 官方主版口径仅量级参照 + 四体对照表（32/44/54/72 body，编译口径几何体 55/85/124/157）](models/booster_t2_jzgripper/README.md#4--两格式手部耦合声明不同动作空间取决于工具链是否执行-mimic)。
 - 如果体检全绿：价值落在"管道可复现 + 双格式对账 + 基准数字"——同样的成立。
 
 ## 管道
@@ -244,12 +244,12 @@ S0 license核对(门) → S1 拉取 → S2 格式校验 → S3 物理体检(门:
 | S0 license 门 | **同仓复指第六件零新定性（R61 确认）**——`LICENSE` blob `d7a14af3` 与 T1/K1/T2/WujiHand/Revo2Hand 逐字节同物；变体三条件沿用（谱系首行 + 主版/Wuji/Revo2 互链 + YS 留池） | [SOURCE.md](models/booster_t2_jzgripper/SOURCE.md) |
 | S1 拉取 | 58 文件 / 56.4 MB 锚点锁定（`12a97516` **零漂移**），**blob-parity 53 件失配 0**；进程级 `GIT_CONFIG_*` 注入 DNS 定向参数 | SOURCE.md / S1-fetch.md |
 | S2 格式校验 | **9 PASS / 1 FAIL**：URDF **51 link/50 joint=43R+7F**、69 引→51 唯一（18 复用）；MJCF 编译 **nbody=45/njnt=44/nq=50/nu=43/ngeom=85/nmesh=51**；**FAIL=`logo` link/joint 重名（变体家族第四件）** | [S2-validation.md](models/booster_t2_jzgripper/reports/S2-validation.md) |
-| S3 物理体检 | **8 PASS / 4 WARN / 1 FAIL**：**42.0058 kg**（主版 41.9938 − 腕部轻量化 0.538452 + 手部 0.5504 闭合；官方 42kg 仅量级参照）；对主版 **35 同名 link/34 同名关节**（33 质量同、踝限位 2 处分歧）；**FAIL=左右 `joint5` velocity=0（上游缺陷零修复）**；逐 body 15 项差异全查明（12 舍入 + 3 合并） | [S3-physics.md](models/booster_t2_jzgripper/reports/S3-physics.md) |
+| S3 物理体检 | **8 PASS / 4 WARN / 1 FAIL**：**42.0058 kg**（主版 41.9938 − 腕部轻量化 0.538452 + 手部 0.5504 闭合；官方 42kg 仅量级参照）；对主版 **35 同名 link/34 同名关节**（33 质量同、踝限位 2 处分歧）；**FAIL=左右 `joint5` velocity=0（上游声明，原因未查明只记录）**；逐 body 15 项差异全查明（12 舍入 + 3 合并；腕部质心两格式不一致 9.2/13.4 cm 只记录） | [S3-physics.md](models/booster_t2_jzgripper/reports/S3-physics.md) |
 | S4 双格式入库 | **104 物理文件 / 112.8 MB 三锚全过**；58=5+53、**未覆盖 0**；两侧 51 网格同哈希（43 唯一内容，8 对镜像） | [S4-package.md](models/booster_t2_jzgripper/reports/S4-package.md) |
 | S5 3D 预览 | **43 滑条（43R）**、bbox y [0.000, 1.413]（与主版逐位同值）；断网 **57 资源 0 外网**；**S5 零改码**；**十六模型基线逐位回归 16/16** | [pipeline/s5_preview/](pipeline/s5_preview/) |
 | S6 基准 | **12,878 steps/s（77.6 µs/step）——十七点序列第 15**（ngeom 85 中 mesh 67，夹爪段网格碰撞为主因候选，不作计数归因）；**展幅 9.7% 一次过**（重跑 0 次）；加载 269.7 ms | [S6-benchmark.md](models/booster_t2_jzgripper/reports/S6-benchmark.md) |
 
-**M16 关键披露**：**两格式手部耦合不可互换**——URDF 每手 5 个 mimic（`joint2–6` 耦合到 `joint1/joint2`，每手实际 1 DoF、有效 33 维），MJCF 无 equality、**43 执行器全独立**（G1 同族动作空间差异，见模型页披露 4）。
+**M16 关键披露**：**两格式手部耦合声明不同**——URDF 每手 5 个 mimic（`joint2–6` 耦合到 `joint1/joint2`）：**执行 mimic 的工具链里每手 1 DoF、有效 33 维**；MJCF 无 equality、43 执行器全独立；**不执行 mimic 的加载器（含本库预览页）两侧同为 43 维——使用前须确认工具链**（G1 同族，见模型页披露 4）。
 
 ## 快速开始
 

@@ -173,14 +173,17 @@ def main():
 
     # 两源网格哈希交集 → 分/合决策
     # 按 kind 过滤（前缀匹配会把 mjcf 主件 xml 混进网格集合——Lite3 实测 5=4+1 口径虚胖）
-    urdf_hashes = {r["sha256"] for r in rows if r["kind"] == "mesh"}
-    mjcf_hashes = {r["sha256"] for r in rows if r["kind"] == "asset"}
+    urdf_rows = [r for r in rows if r["kind"] == "mesh"]
+    mjcf_rows = [r for r in rows if r["kind"] == "asset"]
+    urdf_hashes = {r["sha256"] for r in urdf_rows}
+    mjcf_hashes = {r["sha256"] for r in mjcf_rows}
     overlap = urdf_hashes & mjcf_hashes
     verdict = ("两侧同哈希（同源同内容，STL 同格式）——分目录落位以保持各自引用协议结构"
                if len(overlap) and overlap == urdf_hashes == mjcf_hashes
                else f"哈希交集 {len(overlap)} → 分目录")
     add(results, "s4:mesh-split-decision", "PASS",
-        f"URDF 侧 {mesh_refs} 处引用 → {len(urdf_hashes)} 个物理网格 vs MJCF 侧 {len(mjcf_hashes)} 个，"
+        f"URDF 侧 {mesh_refs} 处引用 → {len(urdf_rows)} 个物理网格文件（其中 {len(urdf_hashes)} 个不同内容）"
+        f" vs MJCF 侧 {len(mjcf_rows)} 个（{len(mjcf_hashes)} 个不同内容），"
         f"{verdict}（不改官方一字节，保持官方 meshdir/相对引用结构，记录在案）")
 
     # dae/ 与 meshes/ 同内容判定（R3-D3 遗留，Go2 特有；config dae_parity 开关，缺省 SKIP）

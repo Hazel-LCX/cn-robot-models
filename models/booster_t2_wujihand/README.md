@@ -8,6 +8,7 @@
 > 主版页见 [booster_t2](../booster_t2/README.md)（本件基座与其逐位对账，见披露 2）；
 > **同机型另一手部变体已入库（M14）**：[booster_t2_revo2hand](../booster_t2_revo2hand/README.md)（53R，22 指节；
 > 与本件**上游目录间网格 37/37 同 blob、wrist_roll 同值 0.156254**——两变体共享躯干池与轻量化腕）。
+> **JZ 夹爪变体已入库（M16）**：[booster_t2_jzgripper](../booster_t2_jzgripper/README.md)（43R=31+12；手部 51 网格中 35 件与本件池同内容）。
 > **71R = 31（基座，与主版同构）+ 40（双手 5 指 × 4 关节 × 2）**——本库首个 70R 量级模型
 > （现役十一模型 revolute 最大 31）；**包围盒 y [0.000, 1.413] 与主版逐位同值**（最高点为头部，手部差异不入顶点——
 > 身高对账随主版：↔ 官网"身高约 140 厘米"）。
@@ -120,4 +121,7 @@ mujoco.mj_step(model, data)
 - 上游漂移监控：pin `12a97516`（S1 对账零漂移，五战）。
 - 侦察件不入库：`workspace/m11_recon/`（两仓树 JSON、变体 urdf/xml 原件、解析脚本）。
 - 上游命名习惯注记：头部关节 `aa_head_yaw_joint`（aa_ 前缀）系主版同款命名（非变体缺陷）。
-- 后续三变体（JZgripper/Revo2Hand/YSgripper）**留池不自动跟进，每件仍走协议②**（R44 条件③）。
+- 变体进度（R62 更正）：**Revo2Hand 已入库（M14/R55）、JZgripper 已入库（M16/R61）**；**YSgripper 43R 留池**，动前协议②（R44 条件③）。
+- **R62 补充披露：腕部件质心两格式不一致**——`wrist_roll` 合并质量两格式同为 0.325394 kg，但质心不同：本机实测
+  **左 2.27 cm / 右 3.17 cm**（MuJoCo 加载 URDF 按 fixed 合并后 vs MJCF 逐 body；Revo2Hand 同类差 4.63 / 4.62 cm）。
+  属上游文件自身差异，原因未查明，只记录不推断。

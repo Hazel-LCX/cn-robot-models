@@ -842,7 +842,7 @@
     {
       "check": "s4:mesh-split-decision",
       "status": "PASS",
-      "detail": "URDF 侧 69 处引用 → 43 个物理网格 vs MJCF 侧 43 个，两侧同哈希（同源同内容，STL 同格式）——分目录落位以保持各自引用协议结构（不改官方一字节，保持官方 meshdir/相对引用结构，记录在案）"
+      "detail": "URDF 侧 69 处引用 → 51 个物理网格文件（其中 43 个不同内容） vs MJCF 侧 51 个（43 个不同内容），两侧同哈希（同源同内容，STL 同格式）——分目录落位以保持各自引用协议结构（不改官方一字节，保持官方 meshdir/相对引用结构，记录在案）"
     },
     {
       "check": "s4:dae-dir-parity",

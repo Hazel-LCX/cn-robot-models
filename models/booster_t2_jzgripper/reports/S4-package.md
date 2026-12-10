@@ -1,4 +1,4 @@
-# S4 入库对账报告 — booster_t2_jzgripper（2026-12-10 18:05）
+# S4 入库对账报告 — booster_t2_jzgripper（2026-12-10 18:30）
 
 **物理文件口径（终审 F1 修正）**：入库物理文件 104 = raw 溯源件 104（URDF 引用 69 处 → 网格物理文件 51，引用行 ≠ 文件数） + 质检自产件 0[]；**总 112.8 MB（raw 溯源件 112,756,931 B + 质检自产件 0 B，G1 口径注明）**（不含 reports/evidence/文档）。字节级复制，raw 未动。
 
@@ -13,7 +13,7 @@ asset 51 · mesh 51 · mjcf 1 · urdf 1
 | 检查项 | 结果 | 明细 |
 |---|---|---|
 | `s4:traceability` | PASS | 104 个 raw 源入库件三锚全过（SHA256 命中 manifest 同路径行 + hash-object 命中上游 ls-tree@pin blob id） |
-| `s4:mesh-split-decision` | PASS | URDF 侧 69 处引用 → 43 个物理网格 vs MJCF 侧 43 个，两侧同哈希（同源同内容，STL 同格式）——分目录落位以保持各自引用协议结构（不改官方一字节，保持官方 meshdir/相对引用结构，记录在案） |
+| `s4:mesh-split-decision` | PASS | URDF 侧 69 处引用 → 51 个物理网格文件（其中 43 个不同内容） vs MJCF 侧 51 个（43 个不同内容），两侧同哈希（同源同内容，STL 同格式）——分目录落位以保持各自引用协议结构（不改官方一字节，保持官方 meshdir/相对引用结构，记录在案） |
 | `s4:dae-dir-parity` | SKIP | 本模型 urdf 无 dae/ 与 meshes/ 双目录结构（G1 为 meshes/ 单池），R3-D3 判定不适用 |
 | `s4:coverage` | PASS | raw 全量 58（除 .git/manifest）= 根级及中间层 5 + 目标子目录 53；子目录 53 全覆盖 = 入库唯一源 53；物理落位 104 件（51 件为双侧同源网格重复落位，同源同内容、两侧引用协议各自独立目录） + 排除 0（其中 meshes/ 冗余 0）（未覆盖：无）——算式按源件口径平账（F1 教训） |
 | `s4:recheck-mjcf` | PASS | 入库后 mjcf/T2_31dof_JZgripper.xml 编译通过：nbody=45 ngeom=85 nmesh=51（官方相对引用结构保持） |
