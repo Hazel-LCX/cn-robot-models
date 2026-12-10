@@ -1,7 +1,7 @@
 {
   "summary": {
     "model": "booster_t2_revo2hand",
-    "date": "2026-12-10 15:18",
+    "date": "2026-12-10 15:34",
     "pass": 9,
     "warn": 4,
     "fail": 0,
@@ -44,7 +44,7 @@
     {
       "check": "urdf:collision-inventory",
       "status": "WARN",
-      "detail": "53/79 link 有 <collision>（{'box': 3, 'mesh': 38, 'cylinder': 12}）；无 collision：['head_yaw_link', 'left_shoulder_pitch_link', 'left_shoulder_roll_link', 'left_wrist_yaw_link', 'left_wrist_roll_link', 'right_shoulder_pitch_link', 'right_shoulder_roll_link', 'right_wrist_yaw_link', 'right_wrist_roll_link', 'waist_pitch_link', 'waist_roll_link', 'left_ankle_pitch_link', 'right_ankle_pitch_link', 'logo', 'left_thumb_tip_link', 'left_index_tip_link', 'left_middle_tip_link', 'left_ring_tip_link', 'left_pinky_tip_link', 'right_thumb_tip_link', 'right_index_tip_link', 'right_middle_tip_link', 'right_ring_tip_link', 'right_pinky_tip_link', 'head_booster_stereo_rgb_link', 'waist_booster_stereo_rgb_link']（标记不自动补，A1；robots/T2/T2_31dof/ 无图片资产（S1 实测）——S3 C1 模板 png 提示不适用）"
+      "detail": "53/79 link 有 <collision>（{'box': 3, 'mesh': 38, 'cylinder': 12}）；无 collision：['head_yaw_link', 'left_shoulder_pitch_link', 'left_shoulder_roll_link', 'left_wrist_yaw_link', 'left_wrist_roll_link', 'right_shoulder_pitch_link', 'right_shoulder_roll_link', 'right_wrist_yaw_link', 'right_wrist_roll_link', 'waist_pitch_link', 'waist_roll_link', 'left_ankle_pitch_link', 'right_ankle_pitch_link', 'logo', 'left_thumb_tip_link', 'left_index_tip_link', 'left_middle_tip_link', 'left_ring_tip_link', 'left_pinky_tip_link', 'right_thumb_tip_link', 'right_index_tip_link', 'right_middle_tip_link', 'right_ring_tip_link', 'right_pinky_tip_link', 'head_booster_stereo_rgb_link', 'waist_booster_stereo_rgb_link']（标记不自动补，A1；robots/T2/T2_31dof_Revo2Hand/ 无图片资产（S1 实测：87 件 = urdf 1 + xml 1 + STL 85）——S3 C1 模板 png 提示不适用）"
     },
     {
       "check": "urdf:joint-limits",

@@ -27,7 +27,7 @@
   [T2 WujiHand · 变体对账新形态（基座 31R 与主版 29/31 限位逐位同，ankle_pitch ×2 上游两文件分歧如实披露）/ logo 重名家族遗传 / 71R 序列末位超线性观察](models/booster_t2_wujihand/README.md#2--变体对账新形态r44-预警首例基座与主版-2931-限位逐位同ankle_pitch-2-分歧) ·
   [DR02 Standard · 网格同名不同物（22 mesh 与 pro 同名但 blob 全异 0 同物，尺寸方向不一非单侧轻量化——变体网格不可互换）/ 名级全集子集+物理重做对账第二例（waist_z origin 11.4cm 真差异）](models/deeprobotics_dr02_std/README.md#1--网格同名不同物r47-附加条款核心与主版-pro-的网格零同物) ·
   [S10_Piper · 两段对账（平台段对 S10 平台 19/19+20/20 零差、臂段对 M20_Piper 8/8+9/9+网格 10/10 同物——同臂不同台实证）/ 复合体无官方基准（21kg 为上限口径非标称）/ `meshes/piper/` 子目录新引用形态](models/deeprobotics_s10_piper/README.md#2--两段对账r51-裁定-3-必做项本件交付) ·
-  [T2 Revo2Hand · 三体对照（躯干池共享 35/37 同 blob、手部各异 22 vs 40 指节、腕部轻量化共享 0.156254）/ 变体对账带限定（限位 32/34，ankle_pitch ×2 分歧）/ wrist_roll 两格式差=base_link 0.238 融合精确闭合 / 池内 12 件未引+上游左右命名不一致](models/booster_t2_revo2hand/README.md#2--变体对账三段r55-裁定-4含预警限定)。
+  [T2 Revo2Hand · 三体对照（躯干池共享：对在库主版 35 同 blob、库内对库内 33；两手部变体间上游 37/37——均注明范围；手部各异 22 vs 40 指节、腕部轻量化共享 0.156254）/ 变体对账带限定（限位 32/34，ankle_pitch ×2 分歧）/ wrist_roll 两格式差=base_link 0.238 融合精确闭合 / 池内 12 件未引+上游左右命名不一致](models/booster_t2_revo2hand/README.md#2--变体对账三段r55-裁定-4含预警限定)。
 - 如果体检全绿：价值落在"管道可复现 + 双格式对账 + 基准数字"——同样的成立。
 
 ## 管道

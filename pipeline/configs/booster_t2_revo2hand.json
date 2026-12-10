@@ -46,7 +46,7 @@
     "cross_alias": {},
     "notes": {
       "joint_range": "注：复合变体无官方逐值 DoF 口径；结构断言以 S2 解析器实测（79L/78J=53R+25F）；effort 0.5~144 N·m 纯记录；**三体对照表（主版 31R / WujiHand 71R / 本件 53R）须入模型页且数字为实测（R55 裁定 4③）**",
-      "upstream_png": "robots/T2/T2_31dof/ 无图片资产（S1 实测）——S3 C1 模板 png 提示不适用"
+      "upstream_png": "robots/T2/T2_31dof_Revo2Hand/ 无图片资产（S1 实测：87 件 = urdf 1 + xml 1 + STL 85）——S3 C1 模板 png 提示不适用"
     }
   },
   "s4": {
