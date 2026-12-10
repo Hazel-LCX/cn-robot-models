@@ -1,7 +1,7 @@
 {
   "summary": {
     "model": "deeprobotics_s10_piper",
-    "date": "2026-12-10 14:15",
+    "date": "2026-12-10 14:34",
     "pass": 8,
     "warn": 5,
     "fail": 0,
@@ -44,7 +44,7 @@
     {
       "check": "urdf:collision-inventory",
       "status": "WARN",
-      "detail": "27/30 link 有 <collision>（{'cylinder': 18, 'box': 9, 'mesh': 10}）；无 collision：['imu_link', 'front_lidar_link', 'back_lidar_link']（标记不自动补，A1；M20_Piper/ 无图片资产（S1 实测）——S3 C1 模板 png 提示不适用）"
+      "detail": "27/30 link 有 <collision>（{'cylinder': 18, 'box': 9, 'mesh': 10}）；无 collision：['imu_link', 'front_lidar_link', 'back_lidar_link']（标记不自动补，A1；S10_Piper/ 无图片资产（S1 实测：62 件 = urdf 1 + xml 1 + STL 54 + usd 6，无 png）——S3 C1 模板 png 提示不适用）"
     },
     {
       "check": "urdf:joint-limits",

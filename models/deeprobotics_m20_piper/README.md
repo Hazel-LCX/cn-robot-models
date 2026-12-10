@@ -8,7 +8,7 @@
 > **上游数据缺陷 FAIL（本库第三个 FAIL 级发现）**：URDF 限位含全角句号 `0。611`，yourdfpy 加载即失败——
 > 详见披露 1（引用此模型前必读）；
 > **同臂复合体第二例已入库（M13）**：[deeprobotics_s10_piper](../deeprobotics_s10_piper/README.md)（S10 平台 + **同一套 Piper 臂**——
-> 臂段 joint1–8 参数 8/8、臂 link 质量 9/9、臂网格按内容 9/9 同物，对账见其披露 2）。
+> 臂段 joint1–8 参数 8/8、臂 link 质量 9/9、臂网格按内容 **10/10** 同物（含池内 `arm_base_link.STL`），对账见其披露 2）。
 
 ## Provenance（来源与授权）
 

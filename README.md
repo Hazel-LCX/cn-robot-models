@@ -26,7 +26,7 @@
   [X30 · 跨格式 scale 对账首例（URDF 5 处镜像+MJCF 4 处，镜像分配策略差异如实披露）/ nu=0 无执行器模型与 S6 展幅定性](models/deeprobotics_x30/README.md#1--跨格式-scale-对账本库首例两侧均有-scale-的模型) ·
   [T2 WujiHand · 变体对账新形态（基座 31R 与主版 29/31 限位逐位同，ankle_pitch ×2 上游两文件分歧如实披露）/ logo 重名家族遗传 / 71R 序列末位超线性观察](models/booster_t2_wujihand/README.md#2--变体对账新形态r44-预警首例基座与主版-2931-限位逐位同ankle_pitch-2-分歧) ·
   [DR02 Standard · 网格同名不同物（22 mesh 与 pro 同名但 blob 全异 0 同物，尺寸方向不一非单侧轻量化——变体网格不可互换）/ 名级全集子集+物理重做对账第二例（waist_z origin 11.4cm 真差异）](models/deeprobotics_dr02_std/README.md#1--网格同名不同物r47-附加条款核心与主版-pro-的网格零同物) ·
-  [S10_Piper · 两段对账（平台段对 S10 平台 19/19+20/20 零差、臂段对 M20_Piper 8/8+9/9+网格 9/9 同物——同臂不同台实证）/ 复合体无官方基准（21kg 为上限口径非标称）/ `meshes/piper/` 子目录新引用形态](models/deeprobotics_s10_piper/README.md#2--两段对账r51-裁定-3-必做项本件交付)。
+  [S10_Piper · 两段对账（平台段对 S10 平台 19/19+20/20 零差、臂段对 M20_Piper 8/8+9/9+网格 10/10 同物——同臂不同台实证）/ 复合体无官方基准（21kg 为上限口径非标称）/ `meshes/piper/` 子目录新引用形态](models/deeprobotics_s10_piper/README.md#2--两段对账r51-裁定-3-必做项本件交付)。
 - 如果体检全绿：价值落在"管道可复现 + 双格式对账 + 基准数字"——同样的成立。
 
 ## 管道
@@ -205,7 +205,7 @@ S0 license核对(门) → S1 拉取 → S2 格式校验 → S3 物理体检(门:
 | S0 license 门 | **同仓复指第七件零新定性（R51 确认）**——`LICENSE.txt` blob `cdc6c065` 与在库六件逐字节同物；R51 协议②批准**复合体先入**（附两条款：S3 必做两段对账/平台未入库声明+互链） | [SOURCE.md](models/deeprobotics_s10_piper/SOURCE.md) |
 | S1 拉取 | 67 文件 / 78.5 MB 锚点锁定**上游新 head `d87167d0`**（R49 裁定 4），**blob-parity 62 件失配 0**；usd 6 件排除；详情页原件落 evidence（146,257→146,256 B，R29 令牌脱敏） | SOURCE.md / S1-fetch.md |
 | S2 格式校验 | **10 PASS / 0 WARN / 0 FAIL 全绿**：URDF **30 link/29 joint=18R+4C+2P+5F**、37 引→27 唯一（10 复用）、**全角字符扫描空**（不重现 M9 缺陷）；MJCF nbody=31/njnt=25/nq=31/**nu=24**（22 hinge+2 slide+1 free） | [S2-validation.md](models/deeprobotics_s10_piper/reports/S2-validation.md) |
-| S3 物理体检 | **8 PASS / 5 WARN / 0 FAIL**：23.657 kg 双侧同值（**复合体无官方基准，official=None 不虚构**）；**交叉对账 27/27 质量一致+COM 差 4.77e-09+22 轴差 0**；**两段对账（R51 条件①）：平台段 19/19 关节零差+20/20 link 质量零差+18.9874 kg；臂段 8/8 关节参数+9/9 link 质量+网格 9/9 内容同物** | [S3-physics.md](models/deeprobotics_s10_piper/reports/S3-physics.md) |
+| S3 物理体检 | **8 PASS / 5 WARN / 0 FAIL**：23.657 kg 双侧同值（**复合体无官方基准，official=None 不虚构**）；**交叉对账 27/27 质量一致+COM 差 4.77e-09+22 轴差 0**；**两段对账（R51 条件①）：平台段 19/19 关节零差+20/20 link 质量零差+18.9874 kg；臂段 8/8 关节参数+9/9 link 质量+网格 10/10 内容同物** | [S3-physics.md](models/deeprobotics_s10_piper/reports/S3-physics.md) |
 | S4 双格式入库 | **56 物理文件 / 53.6 MB 三锚全过**；双侧 27 网格同哈希分目录落位；62=56+6（usd 排除）**未覆盖 0**；**新引用形态 `meshes/piper/` 子目录**（本库首见） | [S4-package.md](models/deeprobotics_s10_piper/reports/S4-package.md) |
 | S5 3D 预览 | **24 滑条（18R+4C+2P）**、包围盒 y [0.000, 0.769]（轮足零位；官网无复合体身高口径）；断网 35 资源 0 外网；**S5 零改码**；**十三模型基线逐位回归 13/13** | [pipeline/s5_preview/](pipeline/s5_preview/) |
 | S6 基准 | **MuJoCo 73,825 steps/s（13.5 µs/step）——十四点序列第六**（31 body/64 geom/24 驱动）；展幅 14.6% 稳过；加载 131.1 ms | [S6-benchmark.md](models/deeprobotics_s10_piper/reports/S6-benchmark.md) |

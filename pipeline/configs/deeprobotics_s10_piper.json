@@ -47,7 +47,7 @@
     "cross_alias": {},
     "notes": {
       "joint_range": "注：复合体无官方 DoF 逐值口径；结构断言以 S2 解析器实测为准（30L/29J=18R+4C+2P+5F）；关节级扭矩/限位官网 S10 页未见逐值——纯体检；effort 10~100 N·m 纯记录",
-      "upstream_png": "M20_Piper/ 无图片资产（S1 实测）——S3 C1 模板 png 提示不适用"
+      "upstream_png": "S10_Piper/ 无图片资产（S1 实测：62 件 = urdf 1 + xml 1 + STL 54 + usd 6，无 png）——S3 C1 模板 png 提示不适用"
     }
   },
   "s4": {
