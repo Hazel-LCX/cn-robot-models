@@ -1,0 +1,96 @@
+{
+  "model": "booster_t2_jzgripper",
+  "format_source": "official",
+  "sources": [
+    {
+      "name": "booster_assets",
+      "repo": "BoosterRobotics/booster_assets",
+      "pin": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "subdir": "robots/T2/T2_31dof_JZgripper",
+      "license_path": "LICENSE",
+      "note": "M16：加速进化 T2 的 JZ 夹爪变体（变体矩阵第四件/夹爪类首件/第十七模型）——R61 协议②五决策点全批；43R = 基座 31（与主版同名同构）+ 每侧 6R 夹爪；license 同仓复指第六件零新定性（d7a14af3 与 T1/K1/T2/WujiHand/Revo2Hand 逐字节同物）；subdir 直指变体子目录（自包含，池 51 全被引）；**R61 六预警见 s2/s3/s4 note**；四体对照表入页（主版 32 / Wuji 72 / Revo2 54 / 本件 44，body 数不含世界坐标系）"
+    }
+  ],
+  "s2": {
+    "urdf": {
+      "source": "booster_assets",
+      "rel": "robots/T2/T2_31dof_JZgripper/T2_31dof_JZgripper.urdf",
+      "package": "T2",
+      "package_root": "robots/T2/T2_31dof_JZgripper",
+      "ref_style": "relative",
+      "note": "lxml 权威 51 link / 50 joint = 43R + 7F 无 floating（world 注释块按 R34 排除）；69 引→51 唯一（18 复用）、scale 0；mass 49 段 min 0.0010(logo)/max 9.7137 零质量 0、总和 42.0058 kg；**R61 预警①：logo 0.001 kg link 与 joint 同名，会重现 S2 names-unique FAIL（家族第四件），零修复披露走 M11 先例**"
+    },
+    "mjcf": {
+      "source": "booster_assets",
+      "model_rel": "robots/T2/T2_31dof_JZgripper/T2_31dof_JZgripper.xml",
+      "scene_rel": "robots/T2/T2_31dof_JZgripper/T2_31dof_JZgripper.xml"
+    },
+    "notes": {}
+  },
+  "s3": {
+    "official": {
+      "mass_kg": 42.0,
+      "tolerance": 0.1,
+      "evidence": "官网 T2 主版口径「重量：约 42 千克*」「自由度 全身：31」（M8 活源原件 models/booster_t2/evidence/official-t2-spec-page.html 269,610 B 逐字节，复指不重复取证）；本件 42.0058 kg 与主版 41.9938 同带",
+      "caliber": "**主版口径仅量级参照（R61 裁定 4 / R55 先例）**：42 kg\\* 系主版 T2 整机，变体为手部替换——不作 PASS/FAIL 判定，如实记录差值；**变体真基准=对主版对账四项**：①31R 基座 type/origin/axis 逐位同构（**踝限位左右 2 处分歧必须写明**）；②共享 35 link 中 33 件质量同、左右 wrist_roll 0.42548→0.156254（Wuji/Revo2 同值轻量化）；③新增 16 link（手部 0.5504 kg）与 16 joint=12R+4F；④四体对照表入页（R61 裁定 4：数字实测、body 不含 world、几何体按编译口径）",
+      "note": "**R61 预警②**：S3 逐 body 质量对账预期 15 处不同、总量两侧相同——12 处为 MJCF 6 位小数舍入（差 <1e-7 kg），3 处为合并：躯干并入 logo（9.7137→9.7147）、左右 wrist_roll 在 MJCF 为 0.320099 = 0.156254 + JZ_base_link 0.149857 + link_Flange 0.013989，须按 M11/M14 写明合并关系；**预警③**「与主版零差」只限 type/origin/axis；**预警④** 网格重叠写明范围（对主版池 33 / Wuji 35 / Revo2 35 / 本件独有 18）；**预警⑤** 碰撞几何以网格为主（67/85），不得写成球体为主"
+    },
+    "sanity": {
+      "ratio_range": [
+        0.005,
+        0.5
+      ],
+      "axis_tolerance": 1e-06,
+      "mass_diff_warn": 0.02
+    },
+    "cross_alias": {},
+    "notes": {
+      "joint_range": "注：变体无官方逐值 DoF 口径；结构断言以 S2 解析器实测（51L/50J=43R+7F）；effort 22~144 N·m 纯记录；**四体对照表（主版 31R / Wuji 71R / Revo2 53R / 本件 43R）须入模型页且数字为实测**",
+      "upstream_png": "robots/T2/T2_31dof_JZgripper/ 无图片资产（S1 实测：53 件 = urdf 1 + xml 1 + STL 51）——S3 C1 模板 png 提示不适用"
+    }
+  },
+  "s4": {
+    "urdf": [
+      {
+        "src_rel": "robots/T2/T2_31dof_JZgripper/T2_31dof_JZgripper.urdf",
+        "dest": "urdf/T2_31dof_JZgripper.urdf"
+      }
+    ],
+    "urdf_meshes": {
+      "package": "T2",
+      "dest_root": "urdf",
+      "note": "relative（meshes/ 前缀，扁平池无子目录）：**R61 裁定 5 预记=唯一源 53（2+51）、物理 104（2+51×2）、未引 0**；以 S4 实测为准"
+    },
+    "mjcf": [
+      {
+        "src_rel": "robots/T2/T2_31dof_JZgripper/T2_31dof_JZgripper.xml",
+        "dest": "mjcf/T2_31dof_JZgripper.xml"
+      }
+    ],
+    "mjcf_assets": {
+      "src_rel": "robots/T2/T2_31dof_JZgripper/meshes",
+      "dest": "mjcf/meshes",
+      "mode": "closure",
+      "note": "MJCF meshdir 相对变体目录；共享池 51 件 closure 全被引（R61 裁定 5）"
+    },
+    "images": [],
+    "recheck": {
+      "mjcf": "mjcf/T2_31dof_JZgripper.xml",
+      "urdf": "urdf/T2_31dof_JZgripper.urdf",
+      "urdf_mesh_dir": "urdf",
+      "note": "relative（meshes/ 前缀）——meshes/ 与 urdf 同目录"
+    },
+    "excluded": [],
+    "note": "JZgripper/ 53 件 = urdf 1 + xml 1 + STL 51；池 51 全被引（未引 0）；唯一源 53、物理 104 预期（R61 确认，以实测为准）"
+  },
+  "s5": {
+    "viewport": "humanoid",
+    "note": "1.4m 级人形+JZ 夹爪——humanoid 机位；43 滑条预期（31 体+12 手部）；零改码预期"
+  },
+  "s6": {
+    "warmup_steps": 100,
+    "bench_steps": 10000,
+    "repeats": 5,
+    "scenario": "固定 qpos0、纯重力、无控制器（人形站立初始姿态，测引擎步进吞吐，不掺控制变量）；**R32/R41/R42 纪律：展幅异常先口径核对（连续 vs 重置）+对照实验，归因开放不作断言**；连续口径与十六模型序列同法"
+  }
+}
