@@ -1,0 +1,96 @@
+{
+  "model": "booster_t2_revo2hand",
+  "format_source": "official",
+  "sources": [
+    {
+      "name": "booster_assets",
+      "repo": "BoosterRobotics/booster_assets",
+      "pin": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "subdir": "robots/T2/T2_31dof_Revo2Hand",
+      "license_path": "LICENSE",
+      "note": "M14：加速进化 T2 的 Revo2Hand 灵巧手变体（变体矩阵第三件/第十五模型）——R55 协议②五决策点全批；53R = 基座 31（与主版逐位同构）+ Revo2 手 22（每手 11 DoF：拇指 3+四指各 2；手部 44 link 合计 0.78 kg）；license 同仓复指第五件零新定性（d7a14af3 与 T1/K1/T2/WujiHand 逐字节同物）；subdir 直指变体子目录（自包含，池 85 = 73 被引 + 12 未引）；**R55 四预警见 s2/s3 note**；三变体对照（主版/WujiHand/本件）须入模型页"
+    }
+  ],
+  "s2": {
+    "urdf": {
+      "source": "booster_assets",
+      "rel": "robots/T2/T2_31dof_Revo2Hand/T2_31dof_Revo2Hand.urdf",
+      "package": "T2",
+      "package_root": "robots/T2/T2_31dof_Revo2Hand",
+      "ref_style": "relative",
+      "note": "lxml 权威 79 link / 78 joint = 53R + 25F 无 floating（R55 ElementTree 复现）；108 引→73 唯一（35 复用）、scale 0；mass 67 段 min 0.001(logo)/max 9.7137 零质量 0、总和 42.2354 kg；**全角字符 0（R55 实测）**；**R55 预警③：logo 0.001 kg link 会重现 S2 names-unique FAIL（三变体皆有），零修复披露走 M11 先例**"
+    },
+    "mjcf": {
+      "source": "booster_assets",
+      "model_rel": "robots/T2/T2_31dof_Revo2Hand/T2_31dof_Revo2Hand.xml",
+      "scene_rel": "robots/T2/T2_31dof_Revo2Hand/T2_31dof_Revo2Hand.xml"
+    },
+    "notes": {}
+  },
+  "s3": {
+    "official": {
+      "mass_kg": 42.0,
+      "tolerance": 0.1,
+      "evidence": "官网 T2 主版口径「重量：约 42 千克*」「自由度 全身：31」（M8 活源原件 models/booster_t2/evidence/official-t2-spec-page.html 269,610 B 逐字节，复指不重复取证）；本件 42.2354 kg 与主版 41.994 同带",
+      "caliber": "**主版口径仅量级参照（R55 裁定 4①）**：42 kg\\* 系主版 T2 整机，变体为手部替换（Revo2 手 0.78 kg）——对账不作主版基准的 PASS/FAIL 判定，如实记录差值；**变体对账真基准=三段**（R55 裁定 4②）：①对主版 T2（基座同构 + 腕部轻量化 + **踝限位 2 处分歧必须写明**）；②对在库 WujiHand（网格 37/37 同 blob + 腕值同源 0.156254）；③网格池 85→73 被引、12 件未引 S4 平账",
+      "note": "**R55 预警①**：与主版 34 同名关节中 type/origin/axis 全同，但限位仅 32 同——左右 ankle_pitch 分歧（主版 −0.6458/+0.3316 vs 本件 −0.8378/+0.5760），页面不得只写'零差'；**R55 预警②**：wrist_roll URDF 0.156254 vs MJCF 0.394254，S3 逐 body 对账须查明并披露 + 核对两格式总质量；**R55 预警④**：网格重叠须写明比较范围（上游目录间 37/37；对在库 WujiHand 目录 35/35）"
+    },
+    "sanity": {
+      "ratio_range": [
+        0.005,
+        0.5
+      ],
+      "axis_tolerance": 1e-06,
+      "mass_diff_warn": 0.02
+    },
+    "cross_alias": {},
+    "notes": {
+      "joint_range": "注：复合变体无官方逐值 DoF 口径；结构断言以 S2 解析器实测（79L/78J=53R+25F）；effort 0.5~144 N·m 纯记录；**三体对照表（主版 31R / WujiHand 71R / 本件 53R）须入模型页且数字为实测（R55 裁定 4③）**",
+      "upstream_png": "robots/T2/T2_31dof/ 无图片资产（S1 实测）——S3 C1 模板 png 提示不适用"
+    }
+  },
+  "s4": {
+    "urdf": [
+      {
+        "src_rel": "robots/T2/T2_31dof_Revo2Hand/T2_31dof_Revo2Hand.urdf",
+        "dest": "urdf/T2_31dof_Revo2Hand.urdf"
+      }
+    ],
+    "urdf_meshes": {
+      "package": "T2",
+      "dest_root": "urdf",
+      "note": "relative（meshes/ 前缀，扁平池无子目录）：**R55 裁定 5 预记=唯一源 75（2+73）、物理 148（2+73×2）、未引 12 件平账**；以 S4 实测为准"
+    },
+    "mjcf": [
+      {
+        "src_rel": "robots/T2/T2_31dof_Revo2Hand/T2_31dof_Revo2Hand.xml",
+        "dest": "mjcf/T2_31dof_Revo2Hand.xml"
+      }
+    ],
+    "mjcf_assets": {
+      "src_rel": "robots/T2/T2_31dof_Revo2Hand/meshes",
+      "dest": "mjcf/meshes",
+      "mode": "closure",
+      "note": "MJCF meshdir 相对变体目录；共享池 85 件 closure，未引 12 件不入（R55 裁定 5）"
+    },
+    "images": [],
+    "recheck": {
+      "mjcf": "mjcf/T2_31dof_Revo2Hand.xml",
+      "urdf": "urdf/T2_31dof_Revo2Hand.urdf",
+      "urdf_mesh_dir": "urdf",
+      "note": "relative（meshes/ 前缀）——meshes/ 与 urdf 同目录"
+    },
+    "excluded": [],
+    "note": "Revo2Hand/ 87 件 = urdf 1 + xml 1 + STL 85；池 85 → 73 被引（12 未引走 coverage 平账）；唯一源 75、物理 148 预期（R55 确认，以实测为准）"
+  },
+  "s5": {
+    "viewport": "humanoid",
+    "note": "1.4m 级人形+Revo2 手——humanoid 机位；53 滑条预期（31 体+22 指节）；v11 标签现成，零改码预期"
+  },
+  "s6": {
+    "warmup_steps": 100,
+    "bench_steps": 10000,
+    "repeats": 5,
+    "scenario": "固定 qpos0、纯重力、无控制器（人形站立初始姿态，测引擎步进吞吐，不掺控制变量）；**R32/R41/R42 纪律：展幅异常先口径核对（连续 vs 重置）+对照实验，归因开放不作断言**；连续口径与十四模型序列同法"
+  }
+}

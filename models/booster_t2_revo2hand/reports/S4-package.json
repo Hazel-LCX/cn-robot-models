@@ -1,0 +1,1223 @@
+{
+  "rows": [
+    {
+      "dest": "mjcf/T2_31dof_Revo2Hand.xml",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/T2_31dof_Revo2Hand.xml",
+      "kind": "mjcf",
+      "sha256": "7ccd2985ddc7e7eeecf253d191872ea0620a7ad0edf389d78f44b71b36835dd4",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/head_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/head_pitch_link.STL",
+      "kind": "asset",
+      "sha256": "f1f59dab47d9e93ce63174b69722c22db9cd336d59ddece822befb1813b501d0",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/head_pitch_link_collision.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/head_pitch_link_collision.STL",
+      "kind": "asset",
+      "sha256": "3ee342ea15b2c0fcff291f98611ed6752447c120edc9b95b990b3fe6697e112c",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/head_yaw_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/head_yaw_link.STL",
+      "kind": "asset",
+      "sha256": "82837cb3b7d1f2a416cf7839bb680cfe468c558c8875531c224cbb673c40fe6d",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_ankle_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_ankle_pitch_link.STL",
+      "kind": "asset",
+      "sha256": "68e0ea886e54c3159b2ae5a94a18917dfb05381298f95df438651968c60f740d",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_ankle_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_ankle_roll_link.STL",
+      "kind": "asset",
+      "sha256": "feeb92e5ff3590817c9b8078c314b0b16a0e03654ba0b8bd6551fd058b341dd4",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_base_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_base_link.STL",
+      "kind": "asset",
+      "sha256": "340401f796bbac762cf85d53e6db4be02cce2f06b66fcf8d6ecb5ba883f06afd",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_base_visual_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_base_visual_link.STL",
+      "kind": "asset",
+      "sha256": "d9d2558da8369d2f0993e46eed3d1e2a11b4927ab2b8c1731d460b72fea04e9e",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_elbow_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_elbow_pitch_link.STL",
+      "kind": "asset",
+      "sha256": "7a629fe2ce0501cdfaaba3d5020ca044d0c71fd44bba85d3818a1c493444cb0c",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_elbow_yaw_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_elbow_yaw_link.STL",
+      "kind": "asset",
+      "sha256": "35afa050a21fcdd20d70307b5d3f4a567a3aef9302daf91659e83502502fd054",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_hip_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_hip_pitch_link.STL",
+      "kind": "asset",
+      "sha256": "75e86c93f4f3be75ae854391d03230f6f032026c32548caef918d359d3178a8f",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_hip_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_hip_roll_link.STL",
+      "kind": "asset",
+      "sha256": "a712069ff4730a942879c30cdba00f6051d74993589462870acff50873741d6d",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_hip_yaw_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_hip_yaw_link.STL",
+      "kind": "asset",
+      "sha256": "1a48820e718a9724d125ef7dd8717501fbfc8e033139267fc66de3c386af8672",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_index_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_index_distal_link.STL",
+      "kind": "asset",
+      "sha256": "634d5c569628c3c2dbc92932065748ed830fb17ccf933959a5834b2759ab8acd",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_index_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_index_proximal_link.STL",
+      "kind": "asset",
+      "sha256": "1fed32c1a8451282b314579eed3903a288a62524dc7d8b08464fb559261bb580",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_index_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_index_touch_link.STL",
+      "kind": "asset",
+      "sha256": "821249c18a0cf66c87aa4029de1f0ce532f03e7a173c951a5121f2df3b301b52",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_knee_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_knee_pitch_link.STL",
+      "kind": "asset",
+      "sha256": "ee66d048f4157b2e5ed221423d1f69d1d72b03609eea124700fa7dbf82166efc",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_middle_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_middle_distal_link.STL",
+      "kind": "asset",
+      "sha256": "e0ff6f648bbb7712bbc7f06bacdd3a574cac2e1bc2398383b57da2d76c88932a",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_middle_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_middle_proximal_link.STL",
+      "kind": "asset",
+      "sha256": "50122ebf6e75698ba2c469efd58e07ad3f82b1a002728cd15802f1c435d54c0c",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_middle_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_middle_touch_link.STL",
+      "kind": "asset",
+      "sha256": "c91b30341a816ac079ec1268c8427ca3a010356002a30b6847b2853a0edf1e6b",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_pinky_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_pinky_distal_link.STL",
+      "kind": "asset",
+      "sha256": "d52822897dcc0de60fff7f2652a7d12a342b47905eff7555eaabcc1bcfcaeac4",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_pinky_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_pinky_proximal_link.STL",
+      "kind": "asset",
+      "sha256": "9f1408568638fbbec4cf32507d4b233fbd8cdb9c862e07cc7da6cd826497caa6",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_pinky_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_pinky_touch_link.STL",
+      "kind": "asset",
+      "sha256": "850ad4ad9daf4188aa17f96588fe5541fb0c70be10d714930b3cb816748258a0",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_ring_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_ring_distal_link.STL",
+      "kind": "asset",
+      "sha256": "c59b62ef04c9cb436f6a6bac5ae9be985eca0d538bc58380c40c00d16079d580",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_ring_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_ring_proximal_link.STL",
+      "kind": "asset",
+      "sha256": "77220c07d5bbc119cb828af89f35cb4cef755bbc98a1cae2dda846268ff59501",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_ring_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_ring_touch_link.STL",
+      "kind": "asset",
+      "sha256": "c2fb7d2c4fb0df91209ab7158d5f17ab59a7aa56522a9e91a3c3884a35ac6ae0",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_shoulder_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_shoulder_pitch_link.STL",
+      "kind": "asset",
+      "sha256": "37a19783477a3b4ad62a22c25b7a4058cbaab9af92df15435baade6ea131fde7",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_shoulder_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_shoulder_roll_link.STL",
+      "kind": "asset",
+      "sha256": "d10c4f38c0fd8c434e5f6fcbda260a34405160b96280638aea77b0d629594568",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_thumb_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_thumb_distal_link.STL",
+      "kind": "asset",
+      "sha256": "99300669452dc8e34d5f62caf31c9c769077af45e0127511cd0c56967fe691a6",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_thumb_metacarpal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_thumb_metacarpal_link.STL",
+      "kind": "asset",
+      "sha256": "415a75193e7773572b0df8a80fa4e1d187a67901a5ff381a89ee5b7df64735ea",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_thumb_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_thumb_proximal_link.STL",
+      "kind": "asset",
+      "sha256": "ccffe779ed683ec5c2f24e3776c11a127e341743142ddd8f275bfded76938da8",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_thumb_proximal_visual_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_thumb_proximal_visual_link.STL",
+      "kind": "asset",
+      "sha256": "bcd5279fb8a4d8ba4b06b3d302caa567fde9add81b057943cc6a445abb9e27b5",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_thumb_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_thumb_touch_link.STL",
+      "kind": "asset",
+      "sha256": "e31a6aa8faf2be8a6bfc3f222ebe7cf59fb5266487d1d98b86a55a7a2524fc20",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_wrist_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_wrist_pitch_link.STL",
+      "kind": "asset",
+      "sha256": "85085ba79d4c1755bbe35a4bce7b0dad732342c9f15cb3732e9d234b12098074",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_wrist_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_wrist_roll_link.STL",
+      "kind": "asset",
+      "sha256": "ea4e1ad6f29610d1fb6e018820a4c3a2dbbfd4e394bdfd3ee5fb806b185e6b25",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/left_wrist_yaw_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_wrist_yaw_link.STL",
+      "kind": "asset",
+      "sha256": "bfc1d2685458c649466daffe1535a79a25576950fae41be0c78a60c77addb499",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/logo.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/logo.STL",
+      "kind": "asset",
+      "sha256": "58edab292a58607e30a92c332bd6283b8b8b76366802bcd8a2c168e754b6a760",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_ankle_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_ankle_pitch_link.STL",
+      "kind": "asset",
+      "sha256": "c65638beb7e080057b10bb46f8a6db311cbeb80aa1b189b4d682f5e1b26d48a0",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_ankle_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_ankle_roll_link.STL",
+      "kind": "asset",
+      "sha256": "a61e8f7879fd8c575506fdf78b82805d67f9a70d3bca9a30bcabb424b89b75c1",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_base_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_base_link.STL",
+      "kind": "asset",
+      "sha256": "2754b59a9132a04a28cf5725d5478599218c9f7dd4b2e13329147e824211ec44",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_base_visual_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_base_visual_link.STL",
+      "kind": "asset",
+      "sha256": "7357830cda11d9749adc1e796aa0e493f8001ac2c21815d40fdc1406a3b3457c",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_elbow_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_elbow_pitch_link.STL",
+      "kind": "asset",
+      "sha256": "1d8d06a76e0fa9897cf740d7ae6fb5c735d36e4ce9cdb6ad8f739c7b50700a24",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_elbow_yaw_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_elbow_yaw_link.STL",
+      "kind": "asset",
+      "sha256": "d6600efeefb0f0189cdf9158173b66e3b76c9104576e11efaa1f72a648be6732",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_hip_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_hip_pitch_link.STL",
+      "kind": "asset",
+      "sha256": "9ba8462670328616b80ffdc9ca4fcb9b956a63bc1945fe3c2915d4c4c4be0eef",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_hip_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_hip_roll_link.STL",
+      "kind": "asset",
+      "sha256": "1aacf29649c00da1d9e276804f3793353dcf2e5d11fb8a834557be03c5a56773",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_hip_yaw_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_hip_yaw_link.STL",
+      "kind": "asset",
+      "sha256": "5bfda02be1109f10b30f1aa87848c0c064a516d917b86df11d6bbe46af371620",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_index_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_index_distal_link.STL",
+      "kind": "asset",
+      "sha256": "44d4b12f55e85baf77685443aa1f38ae521130a58f0b742920f2a99abc1a1efb",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_index_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_index_proximal_link.STL",
+      "kind": "asset",
+      "sha256": "94fdff414f1c29940495d1f0264a50621340cfc30f9b5365b3490d39ae367f2f",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_index_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_index_touch_link.STL",
+      "kind": "asset",
+      "sha256": "a7f7b054539a858173b3e002be2df5ebc60a3e3d8bdf38e32f490a1475809251",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_knee_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_knee_pitch_link.STL",
+      "kind": "asset",
+      "sha256": "a04304cce3fea19a23abee6a22e3910feffba16b59b051b087c50295d058a9f9",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_middle_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_middle_distal_link.STL",
+      "kind": "asset",
+      "sha256": "8f11ee9addab1a1eab40fd765c21389e6f98397166ae5899dc83ddf66f871b3b",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_middle_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_middle_proximal_link.STL",
+      "kind": "asset",
+      "sha256": "56d9f019bad093daf93a736596ab4e7d9b17fb3c79e2be4181d909958cf76a37",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_middle_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_middle_touch_link.STL",
+      "kind": "asset",
+      "sha256": "1fdd83c56c7eccb38b1af2d75742f1681d6a4dff93e9f15a37173e22117fecf0",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_pinky_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_pinky_distal_link.STL",
+      "kind": "asset",
+      "sha256": "14c25fb57059978594ea518860522ae401e3a3602d6a39297c52807620e30bac",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_pinky_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_pinky_proximal_link.STL",
+      "kind": "asset",
+      "sha256": "1a4ba525880efd4da2bcdfd5d2d69a684a02f8c7c01f8e185adf23f47469d0f4",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_pinky_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_pinky_touch_link.STL",
+      "kind": "asset",
+      "sha256": "96ed796046634fead6ac789be979e3b013c3a6d32ba866a31ea92f7c3ebf19ee",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_ring_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_ring_distal_link.STL",
+      "kind": "asset",
+      "sha256": "40acf67de96d432bbbc0a3eda7bbb292cbd2ea0c5f0c78a9b299cf360f3a9f07",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_ring_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_ring_proximal_link.STL",
+      "kind": "asset",
+      "sha256": "89c64252e891bc91567241b74de18d986e20e4e57d74cd10289d7171f6c57dc6",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_ring_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_ring_touch_link.STL",
+      "kind": "asset",
+      "sha256": "f9c0ac36994b014d25b7d5c292cbd39192e5146c8961ded1e8a9702e2d4e62c2",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_shoulder_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_shoulder_pitch_link.STL",
+      "kind": "asset",
+      "sha256": "0e4ca045ba6d27dad6755b426581455ee00c28a32a9d4232f96af30e089535d2",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_shoulder_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_shoulder_roll_link.STL",
+      "kind": "asset",
+      "sha256": "0c3b6f453e934d41b519a22affafc6c9002b0356bc40c425a61a35c82970593c",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_thumb_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_thumb_distal_link.STL",
+      "kind": "asset",
+      "sha256": "f489da4e47935510ffba42016052318f123ef07360fdbbfaadcb0f7d8ddbe28f",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_thumb_metacarpal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_thumb_metacarpal_link.STL",
+      "kind": "asset",
+      "sha256": "15464fa122dddc49a56462898777e9e407f22b81abb03d10aba0d95f8fefc83a",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_thumb_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_thumb_proximal_link.STL",
+      "kind": "asset",
+      "sha256": "17d6f8575ffdc49fd0c8a4525650180a6806ee3fc0a6485f0610040010aeed34",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_thumb_proximal_visual_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_thumb_proximal_visual_link.STL",
+      "kind": "asset",
+      "sha256": "0c415499f0b28609062d1364cd2500cd801a5f4e6a8a2083ae82b8a870404495",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_thumb_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_thumb_touch_link.STL",
+      "kind": "asset",
+      "sha256": "184c29c27b46ea21df210a13af795c49569fcc1b36cd8b8ebe5aa66b4a0f5612",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_wrist_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_wrist_pitch_link.STL",
+      "kind": "asset",
+      "sha256": "25538e72b962faac3c76c7d08ee1839b72cbaeb5403ec0e465546e7d48e27b9e",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_wrist_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_wrist_roll_link.STL",
+      "kind": "asset",
+      "sha256": "e48d25ea4be337bfa5ac05f197ea0fe22bf9ae2d4f3b4b1a426f3fb62b912cc0",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/right_wrist_yaw_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_wrist_yaw_link.STL",
+      "kind": "asset",
+      "sha256": "2b6ce1d4710e95a8f45d58b313f4350168460162f80d788120baeda4f069348a",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/trunk.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/trunk.STL",
+      "kind": "asset",
+      "sha256": "52afacf37b3380f4dc7e028d5cef2cfb1e36145cac2ee73a9b5fcfe1167b81c0",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/waist_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/waist_pitch_link.STL",
+      "kind": "asset",
+      "sha256": "ba2d7dd2d4c811618e86931f6fd6480770fd5168f51b640b94ff79d59d19c953",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/waist_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/waist_roll_link.STL",
+      "kind": "asset",
+      "sha256": "2196475c282ff1ab40c6f9f761725d6411032fcead9ade993703bfbc5bc78967",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/waist_yaw_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/waist_yaw_link.STL",
+      "kind": "asset",
+      "sha256": "c0950ebf894fd9ebf00a69678a713c1b4f2e1a2f1827864707b3d3a8e09ea061",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "mjcf/meshes/waist_yaw_link_collision.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/waist_yaw_link_collision.STL",
+      "kind": "asset",
+      "sha256": "3767612763d5b005c21ac1217b3e078742f51ed63860383ebba61f07da55c481",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/T2_31dof_Revo2Hand.urdf",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/T2_31dof_Revo2Hand.urdf",
+      "kind": "urdf",
+      "sha256": "efe23f9b4ddf4eb736b4e834c3d7320172cdce92ae7609c9af2d942fbeec4923",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/head_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/head_pitch_link.STL",
+      "kind": "mesh",
+      "sha256": "f1f59dab47d9e93ce63174b69722c22db9cd336d59ddece822befb1813b501d0",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/head_pitch_link_collision.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/head_pitch_link_collision.STL",
+      "kind": "mesh",
+      "sha256": "3ee342ea15b2c0fcff291f98611ed6752447c120edc9b95b990b3fe6697e112c",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/head_yaw_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/head_yaw_link.STL",
+      "kind": "mesh",
+      "sha256": "82837cb3b7d1f2a416cf7839bb680cfe468c558c8875531c224cbb673c40fe6d",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_ankle_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_ankle_pitch_link.STL",
+      "kind": "mesh",
+      "sha256": "68e0ea886e54c3159b2ae5a94a18917dfb05381298f95df438651968c60f740d",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_ankle_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_ankle_roll_link.STL",
+      "kind": "mesh",
+      "sha256": "feeb92e5ff3590817c9b8078c314b0b16a0e03654ba0b8bd6551fd058b341dd4",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_base_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_base_link.STL",
+      "kind": "mesh",
+      "sha256": "340401f796bbac762cf85d53e6db4be02cce2f06b66fcf8d6ecb5ba883f06afd",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_base_visual_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_base_visual_link.STL",
+      "kind": "mesh",
+      "sha256": "d9d2558da8369d2f0993e46eed3d1e2a11b4927ab2b8c1731d460b72fea04e9e",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_elbow_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_elbow_pitch_link.STL",
+      "kind": "mesh",
+      "sha256": "7a629fe2ce0501cdfaaba3d5020ca044d0c71fd44bba85d3818a1c493444cb0c",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_elbow_yaw_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_elbow_yaw_link.STL",
+      "kind": "mesh",
+      "sha256": "35afa050a21fcdd20d70307b5d3f4a567a3aef9302daf91659e83502502fd054",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_hip_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_hip_pitch_link.STL",
+      "kind": "mesh",
+      "sha256": "75e86c93f4f3be75ae854391d03230f6f032026c32548caef918d359d3178a8f",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_hip_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_hip_roll_link.STL",
+      "kind": "mesh",
+      "sha256": "a712069ff4730a942879c30cdba00f6051d74993589462870acff50873741d6d",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_hip_yaw_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_hip_yaw_link.STL",
+      "kind": "mesh",
+      "sha256": "1a48820e718a9724d125ef7dd8717501fbfc8e033139267fc66de3c386af8672",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_index_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_index_distal_link.STL",
+      "kind": "mesh",
+      "sha256": "634d5c569628c3c2dbc92932065748ed830fb17ccf933959a5834b2759ab8acd",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_index_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_index_proximal_link.STL",
+      "kind": "mesh",
+      "sha256": "1fed32c1a8451282b314579eed3903a288a62524dc7d8b08464fb559261bb580",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_index_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_index_touch_link.STL",
+      "kind": "mesh",
+      "sha256": "821249c18a0cf66c87aa4029de1f0ce532f03e7a173c951a5121f2df3b301b52",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_knee_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_knee_pitch_link.STL",
+      "kind": "mesh",
+      "sha256": "ee66d048f4157b2e5ed221423d1f69d1d72b03609eea124700fa7dbf82166efc",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_middle_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_middle_distal_link.STL",
+      "kind": "mesh",
+      "sha256": "e0ff6f648bbb7712bbc7f06bacdd3a574cac2e1bc2398383b57da2d76c88932a",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_middle_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_middle_proximal_link.STL",
+      "kind": "mesh",
+      "sha256": "50122ebf6e75698ba2c469efd58e07ad3f82b1a002728cd15802f1c435d54c0c",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_middle_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_middle_touch_link.STL",
+      "kind": "mesh",
+      "sha256": "c91b30341a816ac079ec1268c8427ca3a010356002a30b6847b2853a0edf1e6b",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_pinky_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_pinky_distal_link.STL",
+      "kind": "mesh",
+      "sha256": "d52822897dcc0de60fff7f2652a7d12a342b47905eff7555eaabcc1bcfcaeac4",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_pinky_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_pinky_proximal_link.STL",
+      "kind": "mesh",
+      "sha256": "9f1408568638fbbec4cf32507d4b233fbd8cdb9c862e07cc7da6cd826497caa6",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_pinky_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_pinky_touch_link.STL",
+      "kind": "mesh",
+      "sha256": "850ad4ad9daf4188aa17f96588fe5541fb0c70be10d714930b3cb816748258a0",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_ring_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_ring_distal_link.STL",
+      "kind": "mesh",
+      "sha256": "c59b62ef04c9cb436f6a6bac5ae9be985eca0d538bc58380c40c00d16079d580",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_ring_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_ring_proximal_link.STL",
+      "kind": "mesh",
+      "sha256": "77220c07d5bbc119cb828af89f35cb4cef755bbc98a1cae2dda846268ff59501",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_ring_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_ring_touch_link.STL",
+      "kind": "mesh",
+      "sha256": "c2fb7d2c4fb0df91209ab7158d5f17ab59a7aa56522a9e91a3c3884a35ac6ae0",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_shoulder_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_shoulder_pitch_link.STL",
+      "kind": "mesh",
+      "sha256": "37a19783477a3b4ad62a22c25b7a4058cbaab9af92df15435baade6ea131fde7",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_shoulder_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_shoulder_roll_link.STL",
+      "kind": "mesh",
+      "sha256": "d10c4f38c0fd8c434e5f6fcbda260a34405160b96280638aea77b0d629594568",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_thumb_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_thumb_distal_link.STL",
+      "kind": "mesh",
+      "sha256": "99300669452dc8e34d5f62caf31c9c769077af45e0127511cd0c56967fe691a6",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_thumb_metacarpal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_thumb_metacarpal_link.STL",
+      "kind": "mesh",
+      "sha256": "415a75193e7773572b0df8a80fa4e1d187a67901a5ff381a89ee5b7df64735ea",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_thumb_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_thumb_proximal_link.STL",
+      "kind": "mesh",
+      "sha256": "ccffe779ed683ec5c2f24e3776c11a127e341743142ddd8f275bfded76938da8",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_thumb_proximal_visual_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_thumb_proximal_visual_link.STL",
+      "kind": "mesh",
+      "sha256": "bcd5279fb8a4d8ba4b06b3d302caa567fde9add81b057943cc6a445abb9e27b5",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_thumb_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_thumb_touch_link.STL",
+      "kind": "mesh",
+      "sha256": "e31a6aa8faf2be8a6bfc3f222ebe7cf59fb5266487d1d98b86a55a7a2524fc20",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_wrist_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_wrist_pitch_link.STL",
+      "kind": "mesh",
+      "sha256": "85085ba79d4c1755bbe35a4bce7b0dad732342c9f15cb3732e9d234b12098074",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_wrist_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_wrist_roll_link.STL",
+      "kind": "mesh",
+      "sha256": "ea4e1ad6f29610d1fb6e018820a4c3a2dbbfd4e394bdfd3ee5fb806b185e6b25",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/left_wrist_yaw_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_wrist_yaw_link.STL",
+      "kind": "mesh",
+      "sha256": "bfc1d2685458c649466daffe1535a79a25576950fae41be0c78a60c77addb499",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/logo.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/logo.STL",
+      "kind": "mesh",
+      "sha256": "58edab292a58607e30a92c332bd6283b8b8b76366802bcd8a2c168e754b6a760",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_ankle_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_ankle_pitch_link.STL",
+      "kind": "mesh",
+      "sha256": "c65638beb7e080057b10bb46f8a6db311cbeb80aa1b189b4d682f5e1b26d48a0",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_ankle_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_ankle_roll_link.STL",
+      "kind": "mesh",
+      "sha256": "a61e8f7879fd8c575506fdf78b82805d67f9a70d3bca9a30bcabb424b89b75c1",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_base_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_base_link.STL",
+      "kind": "mesh",
+      "sha256": "2754b59a9132a04a28cf5725d5478599218c9f7dd4b2e13329147e824211ec44",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_base_visual_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_base_visual_link.STL",
+      "kind": "mesh",
+      "sha256": "7357830cda11d9749adc1e796aa0e493f8001ac2c21815d40fdc1406a3b3457c",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_elbow_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_elbow_pitch_link.STL",
+      "kind": "mesh",
+      "sha256": "1d8d06a76e0fa9897cf740d7ae6fb5c735d36e4ce9cdb6ad8f739c7b50700a24",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_elbow_yaw_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_elbow_yaw_link.STL",
+      "kind": "mesh",
+      "sha256": "d6600efeefb0f0189cdf9158173b66e3b76c9104576e11efaa1f72a648be6732",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_hip_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_hip_pitch_link.STL",
+      "kind": "mesh",
+      "sha256": "9ba8462670328616b80ffdc9ca4fcb9b956a63bc1945fe3c2915d4c4c4be0eef",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_hip_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_hip_roll_link.STL",
+      "kind": "mesh",
+      "sha256": "1aacf29649c00da1d9e276804f3793353dcf2e5d11fb8a834557be03c5a56773",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_hip_yaw_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_hip_yaw_link.STL",
+      "kind": "mesh",
+      "sha256": "5bfda02be1109f10b30f1aa87848c0c064a516d917b86df11d6bbe46af371620",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_index_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_index_distal_link.STL",
+      "kind": "mesh",
+      "sha256": "44d4b12f55e85baf77685443aa1f38ae521130a58f0b742920f2a99abc1a1efb",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_index_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_index_proximal_link.STL",
+      "kind": "mesh",
+      "sha256": "94fdff414f1c29940495d1f0264a50621340cfc30f9b5365b3490d39ae367f2f",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_index_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_index_touch_link.STL",
+      "kind": "mesh",
+      "sha256": "a7f7b054539a858173b3e002be2df5ebc60a3e3d8bdf38e32f490a1475809251",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_knee_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_knee_pitch_link.STL",
+      "kind": "mesh",
+      "sha256": "a04304cce3fea19a23abee6a22e3910feffba16b59b051b087c50295d058a9f9",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_middle_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_middle_distal_link.STL",
+      "kind": "mesh",
+      "sha256": "8f11ee9addab1a1eab40fd765c21389e6f98397166ae5899dc83ddf66f871b3b",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_middle_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_middle_proximal_link.STL",
+      "kind": "mesh",
+      "sha256": "56d9f019bad093daf93a736596ab4e7d9b17fb3c79e2be4181d909958cf76a37",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_middle_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_middle_touch_link.STL",
+      "kind": "mesh",
+      "sha256": "1fdd83c56c7eccb38b1af2d75742f1681d6a4dff93e9f15a37173e22117fecf0",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_pinky_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_pinky_distal_link.STL",
+      "kind": "mesh",
+      "sha256": "14c25fb57059978594ea518860522ae401e3a3602d6a39297c52807620e30bac",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_pinky_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_pinky_proximal_link.STL",
+      "kind": "mesh",
+      "sha256": "1a4ba525880efd4da2bcdfd5d2d69a684a02f8c7c01f8e185adf23f47469d0f4",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_pinky_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_pinky_touch_link.STL",
+      "kind": "mesh",
+      "sha256": "96ed796046634fead6ac789be979e3b013c3a6d32ba866a31ea92f7c3ebf19ee",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_ring_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_ring_distal_link.STL",
+      "kind": "mesh",
+      "sha256": "40acf67de96d432bbbc0a3eda7bbb292cbd2ea0c5f0c78a9b299cf360f3a9f07",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_ring_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_ring_proximal_link.STL",
+      "kind": "mesh",
+      "sha256": "89c64252e891bc91567241b74de18d986e20e4e57d74cd10289d7171f6c57dc6",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_ring_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_ring_touch_link.STL",
+      "kind": "mesh",
+      "sha256": "f9c0ac36994b014d25b7d5c292cbd39192e5146c8961ded1e8a9702e2d4e62c2",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_shoulder_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_shoulder_pitch_link.STL",
+      "kind": "mesh",
+      "sha256": "0e4ca045ba6d27dad6755b426581455ee00c28a32a9d4232f96af30e089535d2",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_shoulder_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_shoulder_roll_link.STL",
+      "kind": "mesh",
+      "sha256": "0c3b6f453e934d41b519a22affafc6c9002b0356bc40c425a61a35c82970593c",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_thumb_distal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_thumb_distal_link.STL",
+      "kind": "mesh",
+      "sha256": "f489da4e47935510ffba42016052318f123ef07360fdbbfaadcb0f7d8ddbe28f",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_thumb_metacarpal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_thumb_metacarpal_link.STL",
+      "kind": "mesh",
+      "sha256": "15464fa122dddc49a56462898777e9e407f22b81abb03d10aba0d95f8fefc83a",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_thumb_proximal_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_thumb_proximal_link.STL",
+      "kind": "mesh",
+      "sha256": "17d6f8575ffdc49fd0c8a4525650180a6806ee3fc0a6485f0610040010aeed34",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_thumb_proximal_visual_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_thumb_proximal_visual_link.STL",
+      "kind": "mesh",
+      "sha256": "0c415499f0b28609062d1364cd2500cd801a5f4e6a8a2083ae82b8a870404495",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_thumb_touch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_thumb_touch_link.STL",
+      "kind": "mesh",
+      "sha256": "184c29c27b46ea21df210a13af795c49569fcc1b36cd8b8ebe5aa66b4a0f5612",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_wrist_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_wrist_pitch_link.STL",
+      "kind": "mesh",
+      "sha256": "25538e72b962faac3c76c7d08ee1839b72cbaeb5403ec0e465546e7d48e27b9e",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_wrist_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_wrist_roll_link.STL",
+      "kind": "mesh",
+      "sha256": "e48d25ea4be337bfa5ac05f197ea0fe22bf9ae2d4f3b4b1a426f3fb62b912cc0",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/right_wrist_yaw_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_wrist_yaw_link.STL",
+      "kind": "mesh",
+      "sha256": "2b6ce1d4710e95a8f45d58b313f4350168460162f80d788120baeda4f069348a",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/trunk.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/trunk.STL",
+      "kind": "mesh",
+      "sha256": "52afacf37b3380f4dc7e028d5cef2cfb1e36145cac2ee73a9b5fcfe1167b81c0",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/waist_pitch_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/waist_pitch_link.STL",
+      "kind": "mesh",
+      "sha256": "ba2d7dd2d4c811618e86931f6fd6480770fd5168f51b640b94ff79d59d19c953",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/waist_roll_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/waist_roll_link.STL",
+      "kind": "mesh",
+      "sha256": "2196475c282ff1ab40c6f9f761725d6411032fcead9ade993703bfbc5bc78967",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/waist_yaw_link.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/waist_yaw_link.STL",
+      "kind": "mesh",
+      "sha256": "c0950ebf894fd9ebf00a69678a713c1b4f2e1a2f1827864707b3d3a8e09ea061",
+      "traceable": true,
+      "blob_parity": true
+    },
+    {
+      "dest": "urdf/meshes/waist_yaw_link_collision.STL",
+      "src": "booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/waist_yaw_link_collision.STL",
+      "kind": "mesh",
+      "sha256": "3767612763d5b005c21ac1217b3e078742f51ed63860383ebba61f07da55c481",
+      "traceable": true,
+      "blob_parity": true
+    }
+  ],
+  "checks": [
+    {
+      "check": "s4:traceability",
+      "status": "PASS",
+      "detail": "148 个 raw 源入库件三锚全过（SHA256 命中 manifest 同路径行 + hash-object 命中上游 ls-tree@pin blob id）"
+    },
+    {
+      "check": "s4:mesh-split-decision",
+      "status": "PASS",
+      "detail": "URDF 侧 108 处引用 → 73 个物理网格 vs MJCF 侧 73 个，两侧同哈希（同源同内容，STL 同格式）——分目录落位以保持各自引用协议结构（不改官方一字节，保持官方 meshdir/相对引用结构，记录在案）"
+    },
+    {
+      "check": "s4:dae-dir-parity",
+      "status": "SKIP",
+      "detail": "本模型 urdf 无 dae/ 与 meshes/ 双目录结构（G1 为 meshes/ 单池），R3-D3 判定不适用"
+    },
+    {
+      "check": "s4:coverage",
+      "status": "WARN",
+      "detail": "raw 全量 92（除 .git/manifest）= 根级及中间层 5 + 目标子目录 87；子目录 87 全覆盖 = 入库唯一源 75；物理落位 148 件（73 件为双侧同源网格重复落位，同源同内容、两侧引用协议各自独立目录） + 排除 0（其中 meshes/ 冗余 0）（未覆盖：['booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_index_tip_link.STL', 'booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_middle_tip_link.STL', 'booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_pinky_tip_link.STL', 'booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_ring_tip_link.STL', 'booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_thumb_tip_link.STL', 'booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/left_wrist_roll_link_collision.STL', 'booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_index_tip.STL', 'booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_middle_tip.STL', 'booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_pinky_tip.STL', 'booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_ring_tip.STL', 'booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_thumb_tip.STL', 'booster_assets/robots/T2/T2_31dof_Revo2Hand/meshes/right_wrist_roll_link_collision.STL']）——算式按源件口径平账（F1 教训）"
+    },
+    {
+      "check": "s4:recheck-mjcf",
+      "status": "PASS",
+      "detail": "入库后 mjcf/T2_31dof_Revo2Hand.xml 编译通过：nbody=55 ngeom=124 nmesh=73（官方相对引用结构保持）"
+    },
+    {
+      "check": "s4:recheck-urdf",
+      "status": "PASS",
+      "detail": "入库后 URDF yourdfpy 解析通过：79 links（relative（meshes/ 前缀）——meshes/ 与 urdf 同目录）"
+    }
+  ],
+  "total_bytes": 125626268,
+  "physical_files": 148,
+  "non_raw": []
+}

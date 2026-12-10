@@ -1,7 +1,8 @@
 # SOURCE — booster_t2_revo2hand 来源与 License 核对记录（S0 产物）
 
-> **状态：待审核台确认（协议②送审中，2026-12-10）——S0 license 门未关闭，S1 未启动。**
-> 核对：写码工作台 · 2026-12-10 · 取证方式 = GitHub API 活源（booster_assets@pin 全树 494 件 + 变体 URDF/MJCF 原件下载落 recon）+ lxml 解析器权威口径（R34 规程）+ 树内 blob sha 直算跨变体网格重叠（未下载）+ 在库三件对照（T2 主版 / WujiHand）；M14 选型背景见 REVIEW-REQUEST.md（本次送审件）。
+> **状态：R55 已批（2026-12-10，五决策点全批：选型 A 批准/license 第五件确认/变体三条件沿用+"三体对照表"入页/S3 按四项预警执行/S1 范围确认）——S0 license 门关闭，S1 启动。**
+> 核对：写码工作台 · 2026-12-10 · 取证方式 = GitHub API 活源（booster_assets@pin 全树 494 件 + 变体 URDF/MJCF 原件下载落 recon）+ lxml 解析器权威口径（R34 规程）+ 树内 blob sha 直算跨变体网格重叠 + 在库三件对照；M14 选型背景见 REVIEW-REQUEST.md（git 追溯 `f5f0035`），R55 结论见 REVIEW.md。
+> **[R55 四项预警，S3/S7 必须执行]** ① **"零差"须限定**：与主版同名 34 关节中 type/origin/axis 全同，但**限位只有 32 个相同**——左右 `ankle_pitch` 不同（主版 −0.6458/+0.3316 vs 本件 −0.8378/+0.5760），与 R45 在 WujiHand 发现的分歧同款，页面不得只写"零差"；② **wrist_roll 两格式质量不同**：URDF 0.156254 vs MJCF **0.394254**，S3 逐 body 对账会出现，须按 M11 做法查明+披露并核对两格式总质量；③ **logo 件重现 S2 FAIL**（0.001 kg，三变体皆有 `logo.STL`），零修复如实披露走 M11 先例；④ **网格重叠须写明比较范围**：上游目录间 37/37 同 blob、对在库 WujiHand 目录 35/35（差 2 件为 Wuji 未引用未入库）。另：**"三体对照表"入模型页要求已获裁，表内数字须实测**。
 
 ## 1. 数据源（单仓多机型，booster_assets 第五件——T2 变体矩阵第三件）
 

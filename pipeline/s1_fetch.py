@@ -91,7 +91,10 @@ def clone_sparse(name, cfg):
             return head, label
         except Exception as exc:  # noqa: BLE001 —— 记录后换下一条网络路径
             last_err = str(exc)
-            print(f"  [{label}] 失败：{exc.splitlines()[-1] if exc else exc}")
+            # 通用修正（M14/N2）：异常未必有 splitlines（RuntimeError 即无），先转 str 再取末行，
+            # 否则此处的 AttributeError 会中断“换下一条网络路径”的兜底流程。
+            tail = last_err.splitlines()[-1] if last_err.splitlines() else repr(exc)
+            print(f"  [{label}] 失败：{tail}")
     raise RuntimeError(f"{name} 两条网络路径都失败，最后错误：\n{last_err}")
 
 
